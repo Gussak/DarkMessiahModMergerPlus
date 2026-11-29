@@ -6,6 +6,7 @@ KVPATCHER:
 	kvpatcher,AIdone?: #TODO BLOCK_PATTERN_EXTENDED = re.compile(r'^\s*"?([^"\s]+)"?\s*$') #TODO is '{}' really necessary? it is checking inside the "" and this script doesnt detect '{' on the same line of the block name requiring a pre-patch anyway...
 	
 MODS:
+	Clean savegame cache files? they may interfere with a loaded game??? I found mobs with gskSpawnNameOk that I did not place on a loaded game, so they came from when I created them?!?!!??!
 	Guest room window key at ground floor at shelf. Mimic tower key at rooftop l02b1
 	Add tower windows trigger copy with hatch door trigger l02b1 at rooftop mapadds
 	npcs are not aware of nearby friendlies being damaged or killed. If they see one killed they look around and may see you, only that works? They should hear nearby friendlies pain. Is there some way to make them call for help by default? For ex, manually spawned good human guards if damaged will attack you but even if killed other guards seeing it will totally ignore you.
