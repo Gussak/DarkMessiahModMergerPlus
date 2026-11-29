@@ -403,24 +403,33 @@ function FUNCmapCfg() { #ex.: gskmap_l02_b1-01_GuestHouse_OK.cfg
 	echo "$lstr"
 }
 
+declare -A astrSpawnNpcFlags
 function FUNCspawnFlags() { #help based on https://developer.valvesoftware.com/wiki/Npc_ministrider#Flags
 	local lstrType="$1";shift #NPC OBJ
 	local lbAddDefaults=true;if [[ "${1-}" == --nodefaults ]];then lbAddDefaults=false;shift;fi
 	
 	if [[ "$lstrType" == NPC ]];then
-		local lastrFlags=("${@-FS_None}" FS_FadeCorpse)
-		#if [[ -z "${lastrFlags[*]}" ]];then
-		if $lbAddDefaults;then
-			local lstrSleep=FS_SLEEP;
-			if $bIsNpc;then
-				if $bSpawnNpcsAwake;then
-					lstrSleep=""
+		local lastrFlags=()
+		local lstrFlagsTmp="${astrSpawnNpcFlags[${lstrSummonCmd}]-}"
+		if [[ -n "$lstrFlagsTmp" ]];then
+			lastrFlags=(${lstrFlagsTmp}) #no doublequotes will expand in many entryes thru spaces
+		else
+			lastrFlags=("${@-FS_None}")
+			#if [[ -z "${lastrFlags[*]}" ]];then
+			if $lbAddDefaults;then
+				local lstrSleep=FS_SLEEP;
+				if $bIsNpc;then
+					if $bSpawnNpcsAwake;then
+						lstrSleep=""
+					fi
 				fi
+				
+				mapfile -t lastrFlags < <(echo "${lastrFlags[*]} ${lstrSleep} FS_FALL FS_QUIET" |tr ' ' '\n' |egrep -v "^$" |sort -u)
 			fi
-			
-			mapfile -t lastrFlags < <(echo "${lastrFlags[*]} ${lstrSleep} FS_FALL FS_QUIET" |tr ' ' '\n' |egrep -v "^$" |sort -u)
 		fi
-		mapfile -t lastrFlags < <(echo "${lastrFlags[*]}" |tr ' ' '\n' |sort -u)
+		mapfile -t lastrFlags < <(echo "${lastrFlags[*]} FS_FadeCorpse" |tr ' ' '\n' |sort -u) #FS_FadeCorpse is engine limitations wise
+		#declare -p lstrFlagsTmp lstrSummonCmd astrSpawnNpcFlags lastrFlags >&2 
+		
 		#fi
 		#while [[ $# -gt 0 ]];do
 		local lnFlags=0
@@ -1690,13 +1699,19 @@ if $bCreateSpawnsForCurrentMap;then
 		#strSpawnMode="$(egrep "^gskSpawnMode" "$strFlCondump" |awk '{print $2}')"
 	#fi
 	function FUNCgskOptions() {
+		local lbArray=false;if [[ "$1" == --array ]];then shift;lbArray=true;fi
+		local lnAllowManyIndex=1;if [[ "$1" == --allowmany ]];then shift;lnAllowManyIndex=$1;shift;fi #help <1...> line number
 		local lstrOpt="$1";shift
 		local lstrOptDefaultValue="$1";shift
-		local lstrData="$(egrep "^${lstrOpt}\s" "${strFlCondump}" |egrep -v ForceSpawn|tail -n 1)"&&:
+		local lstrData="$(egrep "^${lstrOpt}\s" "${strFlCondump}" |egrep -v ForceSpawn |tail -n $lnAllowManyIndex |head -n 1)"&&: #TODO explain ForceSpawn
 		if [[ -n "$lstrData" ]];then
 			FUNCechoInfo "lstrData='$lstrData' lstrOpt='$lstrOpt' lstrOptDefaultValue='$lstrOptDefaultValue'" #declare -p lstrData >&2
 			echo "$lstrData" >>"$strFlCondumpCleanNew"
-			echo "$lstrData" |awk '{print $2}' #OUTPUT custom value
+			if $lbArray;then
+				echo "$lstrData" |sed -r -e "s@${lstrOpt}\s*(.*)@\1@g" #OUTPUT custom value array, expected: ID Values...
+			else
+				echo "$lstrData" |awk '{print $2}' #OUTPUT custom value with auto trimmed spaces
+			fi
 		else
 			echo "$lstrOptDefaultValue" #OUTPUT
 		fi
@@ -1712,7 +1727,16 @@ if $bCreateSpawnsForCurrentMap;then
 	bSpawnNpcsAwake="$(FUNCgskOptions "gskSpawnNpcsAwake" false)" #help
 	bAllowBurrow="$(FUNCgskOptions "gskSpawnBurrowAllowed" true)" #help you can override and force re-prepare all mapadds with them all not hidden
 	iSpawnMaxRespawns="$(FUNCgskOptions "gskSpawnMaxRespawns" 1)" #help 
-	declare -p strFlCondump strFlCondumpClean strFlCondumpCleanNew strSpawnTriggerAtID strSpawnTriggerType fSpawnDelayInitial fSpawnDelayIncrement bSpawnNpcsAwake bAllowBurrow >&2
+	
+	nNpcFlagsNpcTot=$(egrep "gskSpawnNpcFlags" "${strFlCondump}" -c)&&:
+	for((nNpcFlagsIndex=1;nNpcFlagsIndex<=nNpcFlagsNpcTot;nNpcFlagsIndex++));do
+		strSpawnNpcFlagsTmp="$(FUNCgskOptions --array --allowmany $nNpcFlagsIndex "gskSpawnNpcFlags" "")"
+		strSpawnNpcFlagsID="$(echo "$strSpawnNpcFlagsTmp" |awk '{print $1}')"
+		astrSpawnNpcFlags[${strSpawnNpcFlagsID}]="$(echo "$strSpawnNpcFlagsTmp" |sed -r -e "s@.*${strSpawnNpcFlagsID}\s*(.*)@\1@g")"
+		if [[ -z "$strSpawnNpcFlagsTmp" ]];then break;fi
+	done
+	
+	declare -p strFlCondump strFlCondumpClean strFlCondumpCleanNew strSpawnTriggerAtID strSpawnTriggerType fSpawnDelayInitial fSpawnDelayIncrement bSpawnNpcsAwake bAllowBurrow nNpcFlagsNpcTot astrSpawnNpcFlags >&2
 	#if egrep "^gskSpawnDelay" "$strFlCondump";then
 		#egrep "^gskSpawnDelay" "$strFlCondump" >>"$strFlCondumpCleanNew"
 		#fSpawnDelayIncrement="$(egrep "^gskSpawnDelay" "$strFlCondump" |awk '{print $2}')"
