@@ -37,7 +37,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -48,7 +48,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -59,7 +59,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -70,7 +70,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -81,7 +81,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -92,7 +92,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -103,7 +103,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -114,7 +114,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -125,7 +125,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -136,7 +136,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -147,7 +147,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -158,7 +158,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -169,7 +169,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -180,7 +180,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -191,7 +191,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -202,7 +202,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 		"add:entity"
 		{
@@ -213,7 +213,7 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
-			"spawnflags"  "656"
+			"spawnflags"  "657"
 		}
 
 	}

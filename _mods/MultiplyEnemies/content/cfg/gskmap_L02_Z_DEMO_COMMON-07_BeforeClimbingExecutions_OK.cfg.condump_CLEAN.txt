@@ -1,9 +1,9 @@
 map     :  l02_z_demo_Common at: 8706 x, 1229 y, -1458 z
 map     :  l02_z_demo_Common at: 8706 x, 1229 y, -1458 z
-gskMapMessage the villagers being killed by necromancers
-gskSpawnNpcFlags +gskSummonVillagerFem FS_DumbAI FS_WaitScript
-gskSpawnNpcFlags +gskSummonVillager    FS_DumbAI FS_WaitScript
+gskMapMessage the villagers being killed by necromancers, FS_SLEEP will help on trying to avoid villagers go moving around, but as soon player looks upwards they may activate the AI
 gskSpawnNpcFlags gskSummonNecromancer  FS_AIalwaysActive
+gskSpawnNpcFlags +gskSummonVillager    FS_DumbAI FS_WaitScript FS_SLEEP
+gskSpawnNpcFlags +gskSummonVillagerFem FS_DumbAI FS_WaitScript FS_SLEEP
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 0/19 )
 prop at 7758 -692 -124 missing modelname
 prop at 7758 -692 -124 missing modelname
