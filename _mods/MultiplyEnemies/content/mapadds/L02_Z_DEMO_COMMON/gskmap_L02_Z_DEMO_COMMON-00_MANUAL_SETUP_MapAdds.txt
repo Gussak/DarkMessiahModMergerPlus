@@ -63,7 +63,7 @@
 		}
 		
 		///////////////// dont allow get out with the crystal while there is combat
-		// I am not 100% sure what I describe here is corret, but the point is it works xD
+		// I am not 100% sure what I describe here is corret, but the point is it seems to work sometimes..
 		"modify:entity"
 		{
 			"TargetMarkers"

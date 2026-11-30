@@ -1,6 +1,7 @@
 map     :  l02_z_demo_Common at: 4372 x, -4061 y, 126 z
 map     :  l02_z_demo_Common at: 4372 x, -4061 y, 126 z
 gskMapMessage at 00_LUMP_ENTITIES.bin: 'targetname' 'button.catchCrystal','origin' '-1750 -5598 -30','classname' 'func_button','id' '3742478','OnPressed' 'sprite_tresor_fin,Kill,,0,-1'
+gskMapMessage the facehuggers in the very end, do not crouch nor try to hide, use the sanctuary shield and kill them all, it will hold finishing the challenge until you kill them all if they can attack you (they can't when you crouch), or I think they lose you as target if you do that...
 gskSpawnTriggerAtID 3742478
 gskSpawnTriggerType OnPressed
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 0/17 )
