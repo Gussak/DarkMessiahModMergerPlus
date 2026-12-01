@@ -297,6 +297,12 @@ while [[ $# -gt 0 && "${1:0:1}" == "-" ]];do
 	shift
 done
 
+nSectorIndex=0
+if [[ -n "$lstrUseThisSector" ]];then
+	nSectorIndex="$(echo "$lstrUseThisSector" |sed -r -e 's@^([0-9]*)_.*@\1@g')"
+	nSectorIndex=$((10#${nSectorIndex}))&&:
+fi
+
 if [[ -n "$lstrUseThisSector" ]] && [[ "$lstrUseThisSector" =~ .*[.].* ]];then
 	FUNCexit 1 "invalid sector, put no dots on it: '$lstrUseThisSector'"
 fi
@@ -935,15 +941,22 @@ function FUNCmapadds() {
 			echo '
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
-			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding FS_LongRangeView)"'"' >>"$lstrFlAddTmp"
+			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding)"'"' >>"$lstrFlAddTmp"
 			;; 
 		"+gskSummonVillagerFem")
 			bIsNpc=true
 			echo '
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
+			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding)"'"' >>"$lstrFlAddTmp"
+			;;
+		mm_npc_create_Leanna|"gskSummonDevLeanna") #mainly for challenge maps where you save her in the end, not meant for normal gameplay
+			bIsNpc=true
+			echo '
+			"classname" "npc_Leanna"
+			"model" "models/NPC/Leanna/Npc_Leanna.mdl"
 			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding FS_LongRangeView)"'"' >>"$lstrFlAddTmp"
-			;; 
+			;;
 		mm_npc_create_necro_guard_bow|"gskSummonNecroGuardBow")
 			bIsNpc=true
 			echo '
@@ -1237,6 +1250,16 @@ function FUNCmapadds() {
 			echo '
 			"classname" "item_food_leek03"
 			"spawnflags"  "'"$(FUNCspawnFlags OBJ)"'"' >>"$lstrFlAddTmp"
+			;;
+		"gskSummonDevNpcNavigatePoint") #helps NPCs navigate (mainly when converting multiplayer to singleplayer maps). TODO spawn something static not collider too to help know where they were placed already, may be a skull rotated weirdly? or the bread doug.
+			local lnInfoNodeIdBegin=$((nSectorIndex*1000))&&:
+			: ${nInfoNodeId:=${lnInfoNodeIdBegin}}
+			((nInfoNodeId++))&&:
+			echo '
+			"classname" "info_node"
+			"combinability" "1"
+			"nodeid" "'"${nInfoNodeId}"'"
+			' >>"$lstrFlAddTmp"
 			;;
 		"gskSummonDevTrapFireSC") # SpellCaster # is messed...
 			lstrIgnore="MessedColliderBoxWontSpawn"
