@@ -3,6 +3,18 @@
 	"PreInitialize"
 	{	
 		
+		"modify:entity"
+		{
+			"TargetMarkers"
+			{
+				"id"	"885675"
+			}
+			"add:key"
+			{
+				"OnLoadGame" "ptp,Kill,,0,-1" //try to prevent being teleported to the begin of the map if you die and reload a saved game
+			}
+		}
+		
 		//////////////////////////////////////////////////
 		// Control NPCs TODO: is failing, just select the NPC and use npc_go :P. Just use +gskNpcMarkedGoThere
 		//"add:entity"

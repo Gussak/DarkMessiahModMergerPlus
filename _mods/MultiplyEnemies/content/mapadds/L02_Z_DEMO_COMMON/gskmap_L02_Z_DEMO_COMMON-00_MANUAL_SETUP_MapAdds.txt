@@ -86,6 +86,18 @@
 				"IfPlayerInCombat" "2"
 			}
 		}
+		"modify:entity"
+		{
+			"TargetMarkers"
+			{
+				"id"	"4615185" //voice.getCrystal, this calls changelevel2 what forces end the map after taking the crystal
+			}
+			"add:key"
+			{
+				//"OnCompletion" "loop,Command,changelevel2 l00hub info_landmark_L00,2.5,-1"
+				"OnCompletion" "loop,Kill,,0,-1" //try to prevent having to go to main menu before killing all foes you want
+			}
+		}
 		
 		/////////////////////// NO FREE HEALINGS (because it is blood magic fuel, and makes things too easy)
 		//TODO everything fails trying to disable phenrig healing
