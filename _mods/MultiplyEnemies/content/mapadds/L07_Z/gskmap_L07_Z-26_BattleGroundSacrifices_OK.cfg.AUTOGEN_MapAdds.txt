@@ -261,7 +261,7 @@
 			"classname" "npc_necromancer_lord"
 			"model" "models/NPC/necromancer_lord/npc_necromancer_lord.mdl"
 			"additionalequipment" "weapon_mm_hook"
-			"spawnflags"  "783"
+			"spawnflags"  "1536"
 		}
 
 		"modify:entity"
