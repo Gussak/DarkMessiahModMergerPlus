@@ -7,8 +7,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_10_FirstSpawns_OK_000"  //gskSummonDevLeanna
-			"origin"      "40 -369 -399"
-			"angles"      "55 77 -0"
+			"origin"      "-249 -640 -399"
+			"angles"      "41 60 -0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"classname" "npc_Leanna"

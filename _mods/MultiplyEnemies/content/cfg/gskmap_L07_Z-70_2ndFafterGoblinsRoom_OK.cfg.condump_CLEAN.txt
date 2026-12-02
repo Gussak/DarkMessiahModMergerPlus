@@ -1,0 +1,83 @@
+map     :  l07_z at: 60 x, -285 y, -276 z
+map     :  l07_z at: 60 x, -285 y, -276 z
+gskMapMessage For Restoration Mod: The Temple
+gskMapMessage at 00_LUMP_ENTITIES.bin: 'model' '*257','targetname' 'trigger_door_petite_porte','origin' '1420 -127 60','classname' 'trigger_once','id' '673834','OnStartTouch' 'door_petite_porte_01,Open,,0,-1'
+gskSpawnTriggerAtID 673834
+gskSpawnTriggerType OnStartTouch
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 0/11 )
+prop at 551 58 -32 missing modelname
+prop at 551 58 -32 missing modelname
+setpos 984.765259 -119.732117 233.755554;setang 29.542999 157.751892 -0.002714
+setpos 984.765259 -119.732117 233.755554;setang 29.542999 157.751892 -0.002714
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 1/11 )
+prop at 528 6 -32 missing modelname
+prop at 528 6 -32 missing modelname
+setpos 984.554138 -120.447227 233.784500;setang 29.279009 164.549850 -0.002693
+setpos 984.554138 -120.447227 233.784500;setang 29.279009 164.549850 -0.002693
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 2/11 )
+prop at 515 -38 -32 missing modelname
+prop at 515 -38 -32 missing modelname
+setpos 984.437805 -121.034195 233.798920;setang 29.147017 170.027802 -0.002682
+setpos 984.437805 -121.034195 233.798920;setang 29.147017 170.027802 -0.002682
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 3/11 )
+prop at 509 -83 -32 missing modelname
+prop at 509 -83 -32 missing modelname
+setpos 984.364319 -121.605331 233.798920;setang 29.147017 175.307755 -0.002682
+setpos 984.364319 -121.605331 233.798920;setang 29.147017 175.307755 -0.002682
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 4/11 )
+prop at 510 -129 -32 missing modelname
+prop at 510 -129 -32 missing modelname
+setpos 984.328186 -122.202629 233.784500;setang 29.279013 -179.214294 -0.002693
+setpos 984.328186 -122.202629 233.784500;setang 29.279013 -179.214294 -0.002693
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 5/11 )
+prop at 512 -166 -32 missing modelname
+prop at 512 -166 -32 missing modelname
+setpos 984.353455 -122.685516 233.784500;setang 29.279016 -174.792313 -0.002693
+setpos 984.353455 -122.685516 233.784500;setang 29.279016 -174.792313 -0.002693
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 6/11 )
+prop at 518 -206 -32 missing modelname
+prop at 518 -206 -32 missing modelname
+setpos 984.424500 -123.214798 233.784500;setang 29.279015 -169.908325 -0.002693
+setpos 984.424500 -123.214798 233.784500;setang 29.279015 -169.908325 -0.002693
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 7/11 )
+prop at 523 -252 -32 missing modelname
+prop at 523 -252 -32 missing modelname
+setpos 984.587830 -123.790337 233.813309;setang 29.015018 -164.430313 -0.002671
+setpos 984.587830 -123.790337 233.813309;setang 29.015018 -164.430313 -0.002671
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 8/11 )
+prop at 1016 7 -32 missing modelname
+prop at 1016 7 -32 missing modelname
+setpos 878.665955 -82.161789 229.926834;setang 58.051594 32.946117 -0.005285
+setpos 878.665955 -82.161789 229.926834;setang 58.051594 32.946117 -0.005285
+gskSummonNecroGuard
+gskSummonNecroGuard
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 9/11 )
+prop at 885 -257 -32 missing modelname
+prop at 885 -257 -32 missing modelname
+setpos 872.030029 -95.685913 229.896500;setang 58.249569 -85.259827 -0.005287
+setpos 872.030029 -95.685913 229.896500;setang 58.249569 -85.259827 -0.005287
+gskSummonNecroGuard
+gskSummonNecroGuard
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 10/11 )
+prop at 1016 -256 97 missing modelname
+prop at 1016 -256 97 missing modelname
+setpos 875.598694 -91.959671 233.450638;setang 32.249142 -49.488720 -0.002938
+setpos 875.598694 -91.959671 233.450638;setang 32.249142 -49.488720 -0.002938
+gskSummonNecromancer
+gskSummonNecromancer
