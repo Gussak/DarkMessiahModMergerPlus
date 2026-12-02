@@ -11,11 +11,13 @@
 			"angles"      "30 110 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_000,SetHealth,0,13,-1,1,killSelfAfterGivingSkillPoints" 
+			//"classname" "npc_crow"
+			//"model" "models/npc/crow/npc_crow.mdl"
+			"classname" "npc_goblin"
+			"model" "models/NPC/goblin/npc_goblin.mdl"
+			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_000,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"  //doesnt work?
 			//"OnSpawnNPC" "mm_player_inputs,GiveSkillPoints,1,0,1,1,gskSkillPointAdd"
-			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1"
+			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1" //nothing happens
 			"spawnflags"  "519"
 		}
 		"add:entity"
@@ -25,11 +27,13 @@
 			"angles"      "26 103 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_001,SetHealth,0,13,-1,1,killSelfAfterGivingSkillPoints" 
+			//"classname" "npc_crow"
+			//"model" "models/npc/crow/npc_crow.mdl"
+			"classname" "npc_goblin"
+			"model" "models/NPC/goblin/npc_goblin.mdl"
+			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_001,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"  //doesnt work?
 			//"OnSpawnNPC" "mm_player_inputs,GiveSkillPoints,1,0,1,1,gskSkillPointAdd"
-			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1"
+			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1" //nothing happens
 			"spawnflags"  "519"
 		}
 		"add:entity"
@@ -39,11 +43,13 @@
 			"angles"      "32 100 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_002,SetHealth,0,13,-1,1,killSelfAfterGivingSkillPoints" 
+			//"classname" "npc_crow"
+			//"model" "models/npc/crow/npc_crow.mdl"
+			"classname" "npc_goblin"
+			"model" "models/NPC/goblin/npc_goblin.mdl"
+			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_002,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"  //doesnt work?
 			//"OnSpawnNPC" "mm_player_inputs,GiveSkillPoints,1,0,1,1,gskSkillPointAdd"
-			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1"
+			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1" //nothing happens
 			"spawnflags"  "519"
 		}
 		"add:entity"
@@ -53,11 +59,13 @@
 			"angles"      "26 94 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_003,SetHealth,0,13,-1,1,killSelfAfterGivingSkillPoints" 
+			//"classname" "npc_crow"
+			//"model" "models/npc/crow/npc_crow.mdl"
+			"classname" "npc_goblin"
+			"model" "models/NPC/goblin/npc_goblin.mdl"
+			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_003,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"  //doesnt work?
 			//"OnSpawnNPC" "mm_player_inputs,GiveSkillPoints,1,0,1,1,gskSkillPointAdd"
-			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1"
+			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1" //nothing happens
 			"spawnflags"  "519"
 		}
 		"add:entity"
@@ -67,11 +75,13 @@
 			"angles"      "31 90 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_004,SetHealth,0,13,-1,1,killSelfAfterGivingSkillPoints" 
+			//"classname" "npc_crow"
+			//"model" "models/npc/crow/npc_crow.mdl"
+			"classname" "npc_goblin"
+			"model" "models/NPC/goblin/npc_goblin.mdl"
+			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_004,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"  //doesnt work?
 			//"OnSpawnNPC" "mm_player_inputs,GiveSkillPoints,1,0,1,1,gskSkillPointAdd"
-			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1"
+			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1" //nothing happens
 			"spawnflags"  "519"
 		}
 		"add:entity"
@@ -81,11 +91,13 @@
 			"angles"      "25 84 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_005,SetHealth,0,13,-1,1,killSelfAfterGivingSkillPoints" 
+			//"classname" "npc_crow"
+			//"model" "models/npc/crow/npc_crow.mdl"
+			"classname" "npc_goblin"
+			"model" "models/NPC/goblin/npc_goblin.mdl"
+			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_005,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"  //doesnt work?
 			//"OnSpawnNPC" "mm_player_inputs,GiveSkillPoints,1,0,1,1,gskSkillPointAdd"
-			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1"
+			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1" //nothing happens
 			"spawnflags"  "519"
 		}
 		"add:entity"

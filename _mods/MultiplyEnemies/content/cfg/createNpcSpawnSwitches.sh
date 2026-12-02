@@ -1237,14 +1237,16 @@ function FUNCmapadds() {
 			"model" "models/npc/crow/npc_crow.mdl"
 			"spawnflags"  "'"$(FUNCspawnFlags NPC)"'"' >>"$lstrFlAddTmp"
 			;;
-		"gskSummonDevSkillPointAdd")
+		"gskSummonDevSkillPointAdd") #TODO FIX, may be cosmetic NPCs like npc_crow cant forward events like OnDeath, may be a foe works?
 			bIsNpc=true
 			echo '
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			"OnSpawnNPC" "'"${lstrTargetName}"',SetHealth,0,13,-1,1,killSelfAfterGivingSkillPoints" 
+			//"classname" "npc_crow"
+			//"model" "models/npc/crow/npc_crow.mdl"
+			"classname" "npc_goblin"
+			"model" "models/NPC/goblin/npc_goblin.mdl"
+			"OnSpawnNPC" "'"${lstrTargetName}"',SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"  //doesnt work?
 			//"OnSpawnNPC" "mm_player_inputs,GiveSkillPoints,1,0,1,1,gskSkillPointAdd"
-			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1"
+			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1" //nothing happens
 			"spawnflags"  "'"$(FUNCspawnFlags NPC)"'"' >>"$lstrFlAddTmp"
 			;;
 		"gskSummonSeagull")
