@@ -1,0 +1,12 @@
+{
+    "$keyvalues.entity_data.mul_damage_adrenaline": "0",
+    "$keyvalues.entity_data.mul_damage_zoom": "0",
+    "$keyvalues.entity_data.mul_force_adrenaline": "0",
+    "$keyvalues.entity_data.non_dodgeable": "0",
+    "__comments__": {
+        "$keyvalues.entity_data.non_dodgeable": "//1",
+        "$keyvalues.entity_data.mul_damage_zoom": "//1",
+        "$keyvalues.entity_data.mul_damage_adrenaline": "//15",
+        "$keyvalues.entity_data.mul_force_adrenaline": "//100"
+    }
+}

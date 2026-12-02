@@ -1,0 +1,20 @@
+{
+    "$keyvalues.entity_data.alwayspush": "0",
+    "$keyvalues.entity_data.ammo": "12",
+    "$keyvalues.entity_data.crushcoeff": "0",
+    "$keyvalues.entity_data.damageothercoeff": "0",
+    "$keyvalues.entity_data.impactothercoeff": "0",
+    "$keyvalues.entity_data.rangeattack": "180",
+    "$keyvalues.entity_data.speed_attack": "0.1",
+    "$keyvalues.entity_data.WDmg": "0",
+    "$keyvalues.entity_data.WPiercing": "0",
+    "__comments__": {
+        "$keyvalues.entity_data.WDmg": "// even with damage 0 it still gives a lot of damage, dont use it to fight :(",
+        "$keyvalues.entity_data.damageothercoeff": "//1",
+        "$keyvalues.entity_data.impactothercoeff": "//100",
+        "$keyvalues.entity_data.crushcoeff": "//1",
+        "$keyvalues.entity_data.alwayspush": "// 2 always push npcs, but as it has infinite arrows becomes over powerful",
+        "$keyvalues.entity_data.ammo": "// Used by bows but not by rope bow that always has infinite arrows?",
+        "$keyvalues.entity_data.speed_attack": "// Animation speed in % (1.0=100%) but not for rope bow? :("
+    }
+}
