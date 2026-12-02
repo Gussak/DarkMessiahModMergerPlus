@@ -6,7 +6,181 @@
 
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_000"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_000"  //gskSummonDevSkillPointAdd
+			"origin"      "685 -96 -31"
+			"angles"      "39 -8 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_70_2ndFafterGoblinsRoom_OK_000,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_70_2ndFafterGoblinsRoom_OK_000,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_001"  //gskSummonDevSkillPointAdd
+			"origin"      "709 -76 -31"
+			"angles"      "42 -15 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_70_2ndFafterGoblinsRoom_OK_001,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_70_2ndFafterGoblinsRoom_OK_001,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_002"  //gskSummonDevSkillPointAdd
+			"origin"      "743 -83 -31"
+			"angles"      "47 -15 -0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_70_2ndFafterGoblinsRoom_OK_002,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_70_2ndFafterGoblinsRoom_OK_002,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_003"  //gskSummonDevSkillPointAdd
+			"origin"      "743 -111 -31"
+			"angles"      "48 -6 -0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_70_2ndFafterGoblinsRoom_OK_003,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_70_2ndFafterGoblinsRoom_OK_003,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_004"  //gskSummonDevSkillPointAdd
+			"origin"      "726 -143 -31"
+			"angles"      "45 5 -0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_70_2ndFafterGoblinsRoom_OK_004,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_70_2ndFafterGoblinsRoom_OK_004,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_005"  //gskSummonDevSkillPointAdd
+			"origin"      "695 -132 -31"
+			"angles"      "41 2 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_70_2ndFafterGoblinsRoom_OK_005,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_70_2ndFafterGoblinsRoom_OK_005,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_006"  //gskSummonNecroGuardBow
 			"origin"      "551 58 -31"
 			"angles"      "29 -23 -0"
 			"physdamagescale" "1.0"
@@ -21,7 +195,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_001"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_007"  //gskSummonNecroGuardBow
 			"origin"      "528 6 -31"
 			"angles"      "29 -16 -0"
 			"physdamagescale" "1.0"
@@ -36,7 +210,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_002"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_008"  //gskSummonNecroGuardBow
 			"origin"      "515 -38 -31"
 			"angles"      "29 -10 -0"
 			"physdamagescale" "1.0"
@@ -51,7 +225,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_003"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_009"  //gskSummonNecroGuardBow
 			"origin"      "509 -83 -31"
 			"angles"      "29 -5 -0"
 			"physdamagescale" "1.0"
@@ -66,7 +240,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_004"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_010"  //gskSummonNecroGuardBow
 			"origin"      "510 -129 -31"
 			"angles"      "29 1 -0"
 			"physdamagescale" "1.0"
@@ -81,7 +255,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_005"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_011"  //gskSummonNecroGuardBow
 			"origin"      "512 -166 -31"
 			"angles"      "29 6 -0"
 			"physdamagescale" "1.0"
@@ -96,7 +270,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_006"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_012"  //gskSummonNecroGuardBow
 			"origin"      "518 -206 -31"
 			"angles"      "29 11 -0"
 			"physdamagescale" "1.0"
@@ -111,7 +285,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_007"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_013"  //gskSummonNecroGuardBow
 			"origin"      "523 -252 -31"
 			"angles"      "29 16 -0"
 			"physdamagescale" "1.0"
@@ -126,25 +300,25 @@
 		}
 //		"add:entity"
 //		{
-//			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_008"  //gskSummonNecroGuard
+//			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_014"  //gskSummonNecroGuard
 //			"origin"      "1016 7 -31"
 //			"angles"      "58 -148 -0"
 //			"physdamagescale" "1.0"
 //			"radiusforrandomattitude" "500"
-//			"targetname"   "gskSpawn_70_2ndFafterGoblinsRoom_OK_008_TODO_FixMissingSupportFor_gskSummonNecroGuard"
+//			"targetname"   "gskSpawn_70_2ndFafterGoblinsRoom_OK_014_TODO_FixMissingSupportFor_gskSummonNecroGuard"
 //		}
 //		"add:entity"
 //		{
-//			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_009"  //gskSummonNecroGuard
+//			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_015"  //gskSummonNecroGuard
 //			"origin"      "885 -257 -31"
 //			"angles"      "58 95 -0"
 //			"physdamagescale" "1.0"
 //			"radiusforrandomattitude" "500"
-//			"targetname"   "gskSpawn_70_2ndFafterGoblinsRoom_OK_009_TODO_FixMissingSupportFor_gskSummonNecroGuard"
+//			"targetname"   "gskSpawn_70_2ndFafterGoblinsRoom_OK_015_TODO_FixMissingSupportFor_gskSummonNecroGuard"
 //		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_010"  //gskSummonNecromancer
+			"targetname"  "gskSpawn_70_2ndFafterGoblinsRoom_OK_016"  //gskSummonNecromancer
 			"origin"      "1016 -256 98"
 			"angles"      "32 131 -0"
 			"physdamagescale" "1.0"
@@ -203,7 +377,19 @@
 
 				"Template08" "gskSpawn_70_2ndFafterGoblinsRoom_OK_007"
 
-				"Template09" "gskSpawn_70_2ndFafterGoblinsRoom_OK_010"
+				"Template09" "gskSpawn_70_2ndFafterGoblinsRoom_OK_008"
+
+				"Template10" "gskSpawn_70_2ndFafterGoblinsRoom_OK_009"
+
+				"Template11" "gskSpawn_70_2ndFafterGoblinsRoom_OK_010"
+
+				"Template12" "gskSpawn_70_2ndFafterGoblinsRoom_OK_011"
+
+				"Template13" "gskSpawn_70_2ndFafterGoblinsRoom_OK_012"
+
+				"Template14" "gskSpawn_70_2ndFafterGoblinsRoom_OK_013"
+
+				"Template15" "gskSpawn_70_2ndFafterGoblinsRoom_OK_016"
 
 			}
 		}

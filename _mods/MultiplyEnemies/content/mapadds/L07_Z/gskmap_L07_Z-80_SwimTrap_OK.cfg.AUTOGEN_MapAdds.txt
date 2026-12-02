@@ -6,7 +6,181 @@
 
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_000"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_80_SwimTrap_OK_000"  //gskSummonDevSkillPointAdd
+			"origin"      "2048 -800 -399"
+			"angles"      "33 -1 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_000,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_000,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_80_SwimTrap_OK_001"  //gskSummonDevSkillPointAdd
+			"origin"      "2057 -777 -399"
+			"angles"      "34 -9 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_001,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_001,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_80_SwimTrap_OK_002"  //gskSummonDevSkillPointAdd
+			"origin"      "2088 -768 -399"
+			"angles"      "40 -15 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_002,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_002,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_80_SwimTrap_OK_003"  //gskSummonDevSkillPointAdd
+			"origin"      "2108 -783 -399"
+			"angles"      "45 -10 -0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_003,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_003,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_80_SwimTrap_OK_004"  //gskSummonDevSkillPointAdd
+			"origin"      "2109 -805 -399"
+			"angles"      "46 2 -0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_004,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_004,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_80_SwimTrap_OK_005"  //gskSummonDevSkillPointAdd
+			"origin"      "2072 -819 -399"
+			"angles"      "37 7 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_005,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_005,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_80_SwimTrap_OK_006"  //gskSummonNecroGuardBow
 			"origin"      "482 -971 -399"
 			"angles"      "27 13 0"
 			"physdamagescale" "1.0"
@@ -21,7 +195,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_001"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_80_SwimTrap_OK_007"  //gskSummonNecroGuardBow
 			"origin"      "476 -930 -399"
 			"angles"      "27 5 0"
 			"physdamagescale" "1.0"
@@ -36,7 +210,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_002"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_80_SwimTrap_OK_008"  //gskSummonNecroGuardBow
 			"origin"      "476 -889 -399"
 			"angles"      "27 -4 0"
 			"physdamagescale" "1.0"
@@ -51,7 +225,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_003"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_80_SwimTrap_OK_009"  //gskSummonNecroGuardBow
 			"origin"      "473 -850 -399"
 			"angles"      "26 -11 0"
 			"physdamagescale" "1.0"
@@ -66,7 +240,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_004"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_80_SwimTrap_OK_010"  //gskSummonNecroGuardBow
 			"origin"      "474 -813 -399"
 			"angles"      "25 4 0"
 			"physdamagescale" "1.0"
@@ -81,7 +255,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_005"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_80_SwimTrap_OK_011"  //gskSummonNecroGuardBow
 			"origin"      "480 -764 -399"
 			"angles"      "26 -3 0"
 			"physdamagescale" "1.0"
@@ -96,7 +270,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_006"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_80_SwimTrap_OK_012"  //gskSummonNecroGuardBow
 			"origin"      "473 -723 -399"
 			"angles"      "25 -9 0"
 			"physdamagescale" "1.0"
@@ -111,7 +285,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_007"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_80_SwimTrap_OK_013"  //gskSummonNecroGuardBow
 			"origin"      "561 -605 -399"
 			"angles"      "28 -30 0"
 			"physdamagescale" "1.0"
@@ -126,7 +300,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_008"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_80_SwimTrap_OK_014"  //gskSummonNecroGuardBow
 			"origin"      "559 -648 -399"
 			"angles"      "29 -23 0"
 			"physdamagescale" "1.0"
@@ -141,7 +315,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_009"  //gskSummonNecroGuardBow
+			"targetname"  "gskSpawn_80_SwimTrap_OK_015"  //gskSummonNecroGuardBow
 			"origin"      "562 -681 -399"
 			"angles"      "30 -18 0"
 			"physdamagescale" "1.0"
@@ -156,7 +330,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_010"  //gskSummonNecroGuardShield
+			"targetname"  "gskSpawn_80_SwimTrap_OK_016"  //gskSummonNecroGuardShield
 			"origin"      "1253 -776 -399"
 			"angles"      "30 -4 0"
 			"physdamagescale" "1.0"
@@ -169,7 +343,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_011"  //gskSummonNecroGuardShield
+			"targetname"  "gskSpawn_80_SwimTrap_OK_017"  //gskSummonNecroGuardShield
 			"origin"      "1285 -865 -399"
 			"angles"      "32 13 0"
 			"physdamagescale" "1.0"
@@ -182,7 +356,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_012"  //gskSummonNecroGuardShield
+			"targetname"  "gskSpawn_80_SwimTrap_OK_018"  //gskSummonNecroGuardShield
 			"origin"      "1437 -961 -399"
 			"angles"      "21 16 0"
 			"physdamagescale" "1.0"
@@ -195,7 +369,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_013"  //gskSummonNecroGuardShield
+			"targetname"  "gskSpawn_80_SwimTrap_OK_019"  //gskSummonNecroGuardShield
 			"origin"      "1409 -668 -399"
 			"angles"      "20 -12 0"
 			"physdamagescale" "1.0"
@@ -208,7 +382,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_014"  //gskSummonNecroGuardShield
+			"targetname"  "gskSpawn_80_SwimTrap_OK_020"  //gskSummonNecroGuardShield
 			"origin"      "1458 -778 -399"
 			"angles"      "22 -2 0"
 			"physdamagescale" "1.0"
@@ -221,7 +395,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_015"  //gskSummonNecroGuardShield
+			"targetname"  "gskSpawn_80_SwimTrap_OK_021"  //gskSummonNecroGuardShield
 			"origin"      "1613 -821 -399"
 			"angles"      "30 4 0"
 			"physdamagescale" "1.0"
@@ -234,7 +408,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_016"  //gskSummonNecroGuardShield
+			"targetname"  "gskSpawn_80_SwimTrap_OK_022"  //gskSummonNecroGuardShield
 			"origin"      "1812 -694 -399"
 			"angles"      "45 -24 -0"
 			"physdamagescale" "1.0"
@@ -247,7 +421,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_017"  //gskSummonNecroGuardShield
+			"targetname"  "gskSpawn_80_SwimTrap_OK_023"  //gskSummonNecroGuardShield
 			"origin"      "2072 -682 -399"
 			"angles"      "65 -105 -0"
 			"physdamagescale" "1.0"
@@ -260,7 +434,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_80_SwimTrap_OK_018"  //gskSummonNecroGuardShield
+			"targetname"  "gskSpawn_80_SwimTrap_OK_024"  //gskSummonNecroGuardShield
 			"origin"      "2069 -910 -399"
 			"angles"      "65 103 -0"
 			"physdamagescale" "1.0"
@@ -376,6 +550,18 @@
 				"Template02" "gskSpawn_80_SwimTrap_OK_017"
 
 				"Template03" "gskSpawn_80_SwimTrap_OK_018"
+
+				"Template04" "gskSpawn_80_SwimTrap_OK_019"
+
+				"Template05" "gskSpawn_80_SwimTrap_OK_020"
+
+				"Template06" "gskSpawn_80_SwimTrap_OK_021"
+
+				"Template07" "gskSpawn_80_SwimTrap_OK_022"
+
+				"Template08" "gskSpawn_80_SwimTrap_OK_023"
+
+				"Template09" "gskSpawn_80_SwimTrap_OK_024"
 
 			}
 		}

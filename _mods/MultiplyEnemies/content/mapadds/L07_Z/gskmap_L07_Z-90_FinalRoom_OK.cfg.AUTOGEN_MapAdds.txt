@@ -6,7 +6,181 @@
 
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_000"  //gskSummonFacehugger
+			"targetname"  "gskSpawn_90_FinalRoom_OK_000"  //gskSummonDevSkillPointAdd
+			"origin"      "446 -800 -399"
+			"angles"      "38 9 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_90_FinalRoom_OK_000,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_90_FinalRoom_OK_000,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_90_FinalRoom_OK_001"  //gskSummonDevSkillPointAdd
+			"origin"      "461 -777 -399"
+			"angles"      "40 2 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_90_FinalRoom_OK_001,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_90_FinalRoom_OK_001,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_90_FinalRoom_OK_002"  //gskSummonDevSkillPointAdd
+			"origin"      "489 -765 -399"
+			"angles"      "45 -4 -0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_90_FinalRoom_OK_002,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_90_FinalRoom_OK_002,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_90_FinalRoom_OK_003"  //gskSummonDevSkillPointAdd
+			"origin"      "502 -789 -399"
+			"angles"      "48 8 -0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_90_FinalRoom_OK_003,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_90_FinalRoom_OK_003,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_90_FinalRoom_OK_004"  //gskSummonDevSkillPointAdd
+			"origin"      "494 -813 -399"
+			"angles"      "45 17 -0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_90_FinalRoom_OK_004,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_90_FinalRoom_OK_004,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_90_FinalRoom_OK_005"  //gskSummonDevSkillPointAdd
+			"origin"      "462 -815 -399"
+			"angles"      "40 14 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_90_FinalRoom_OK_005,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_90_FinalRoom_OK_005,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_90_FinalRoom_OK_006"  //gskSummonFacehugger
 			"origin"      "67 -861 -367"
 			"angles"      "77 142 -0"
 			"physdamagescale" "1.0"
@@ -17,7 +191,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_001"  //gskSummonFacehugger
+			"targetname"  "gskSpawn_90_FinalRoom_OK_007"  //gskSummonFacehugger
 			"origin"      "-121 -860 -367"
 			"angles"      "77 36 -0"
 			"physdamagescale" "1.0"
@@ -28,7 +202,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_002"  //gskSummonFacehugger
+			"targetname"  "gskSpawn_90_FinalRoom_OK_008"  //gskSummonFacehugger
 			"origin"      "-121 -700 -375"
 			"angles"      "75 -44 -0"
 			"physdamagescale" "1.0"
@@ -39,7 +213,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_003"  //gskSummonFacehugger
+			"targetname"  "gskSpawn_90_FinalRoom_OK_009"  //gskSummonFacehugger
 			"origin"      "73 -712 -367"
 			"angles"      "76 -141 -0"
 			"physdamagescale" "1.0"
@@ -50,7 +224,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_004"  //gskSummonFacehugger
+			"targetname"  "gskSpawn_90_FinalRoom_OK_010"  //gskSummonFacehugger
 			"origin"      "76 -789 -367"
 			"angles"      "79 -178 -0"
 			"physdamagescale" "1.0"
@@ -61,7 +235,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_005"  //gskSummonFacehugger
+			"targetname"  "gskSpawn_90_FinalRoom_OK_011"  //gskSummonFacehugger
 			"origin"      "-20 -881 -375"
 			"angles"      "80 93 -0"
 			"physdamagescale" "1.0"
@@ -72,7 +246,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_006"  //gskSummonFacehugger
+			"targetname"  "gskSpawn_90_FinalRoom_OK_012"  //gskSummonFacehugger
 			"origin"      "-134 -789 -375"
 			"angles"      "78 -1 -0"
 			"physdamagescale" "1.0"
@@ -83,7 +257,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_007"  //gskSummonFacehugger
+			"targetname"  "gskSpawn_90_FinalRoom_OK_013"  //gskSummonFacehugger
 			"origin"      "-20 -706 -367"
 			"angles"      "81 -93 -0"
 			"physdamagescale" "1.0"
@@ -94,7 +268,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_008"  //gskSummonSpiderRegular
+			"targetname"  "gskSpawn_90_FinalRoom_OK_014"  //gskSummonSpiderRegular
 			"origin"      "-15 -546 -399"
 			"angles"      "65 -92 -0"
 			"physdamagescale" "1.0"
@@ -106,7 +280,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_009"  //gskSummonSpiderRegular
+			"targetname"  "gskSpawn_90_FinalRoom_OK_015"  //gskSummonSpiderRegular
 			"origin"      "110 -544 -399"
 			"angles"      "62 -119 -0"
 			"physdamagescale" "1.0"
@@ -118,7 +292,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_010"  //gskSummonSpiderRegular
+			"targetname"  "gskSpawn_90_FinalRoom_OK_016"  //gskSummonSpiderRegular
 			"origin"      "238 -690 -399"
 			"angles"      "62 -159 -0"
 			"physdamagescale" "1.0"
@@ -130,7 +304,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_011"  //gskSummonSpiderRegular
+			"targetname"  "gskSpawn_90_FinalRoom_OK_017"  //gskSummonSpiderRegular
 			"origin"      "238 -856 -399"
 			"angles"      "63 167 -0"
 			"physdamagescale" "1.0"
@@ -142,7 +316,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_012"  //gskSummonSpiderRegular
+			"targetname"  "gskSpawn_90_FinalRoom_OK_018"  //gskSummonSpiderRegular
 			"origin"      "133 -1033 -399"
 			"angles"      "61 124 -0"
 			"physdamagescale" "1.0"
@@ -154,7 +328,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_013"  //gskSummonSpiderRegular
+			"targetname"  "gskSpawn_90_FinalRoom_OK_019"  //gskSummonSpiderRegular
 			"origin"      "26 -1058 -399"
 			"angles"      "63 101 -0"
 			"physdamagescale" "1.0"
@@ -166,7 +340,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_014"  //gskSummonSpiderRegular
+			"targetname"  "gskSpawn_90_FinalRoom_OK_020"  //gskSummonSpiderRegular
 			"origin"      "-69 -1064 -399"
 			"angles"      "62 81 -0"
 			"physdamagescale" "1.0"
@@ -178,7 +352,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_015"  //gskSummonSpiderRegular
+			"targetname"  "gskSpawn_90_FinalRoom_OK_021"  //gskSummonSpiderRegular
 			"origin"      "-168 -1039 -399"
 			"angles"      "61 60 -0"
 			"physdamagescale" "1.0"
@@ -190,7 +364,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_016"  //gskSummonSpiderRegular
+			"targetname"  "gskSpawn_90_FinalRoom_OK_022"  //gskSummonSpiderRegular
 			"origin"      "-153 -1133 -399"
 			"angles"      "55 70 -0"
 			"physdamagescale" "1.0"
@@ -202,7 +376,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_017"  //gskSummonSpiderRegular
+			"targetname"  "gskSpawn_90_FinalRoom_OK_023"  //gskSummonSpiderRegular
 			"origin"      "77 -1146 -399"
 			"angles"      "55 106 -0"
 			"physdamagescale" "1.0"
@@ -214,7 +388,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_90_FinalRoom_OK_018"  //gskSummonSpiderRegular
+			"targetname"  "gskSpawn_90_FinalRoom_OK_024"  //gskSummonSpiderRegular
 			"origin"      "-26 -1144 -399"
 			"angles"      "56 90 -0"
 			"physdamagescale" "1.0"
@@ -329,6 +503,18 @@
 				"Template02" "gskSpawn_90_FinalRoom_OK_017"
 
 				"Template03" "gskSpawn_90_FinalRoom_OK_018"
+
+				"Template04" "gskSpawn_90_FinalRoom_OK_019"
+
+				"Template05" "gskSpawn_90_FinalRoom_OK_020"
+
+				"Template06" "gskSpawn_90_FinalRoom_OK_021"
+
+				"Template07" "gskSpawn_90_FinalRoom_OK_022"
+
+				"Template08" "gskSpawn_90_FinalRoom_OK_023"
+
+				"Template09" "gskSpawn_90_FinalRoom_OK_024"
 
 			}
 		}

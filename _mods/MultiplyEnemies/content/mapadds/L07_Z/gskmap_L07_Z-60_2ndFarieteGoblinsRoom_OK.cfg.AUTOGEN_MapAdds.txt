@@ -6,7 +6,181 @@
 
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_000"  //gskSummonGoblin
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_000"  //gskSummonDevSkillPointAdd
+			"origin"      "1710 -118 -31"
+			"angles"      "34 -6 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_000,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_000,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_001"  //gskSummonDevSkillPointAdd
+			"origin"      "1729 -98 -31"
+			"angles"      "37 -15 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_001,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_001,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_002"  //gskSummonDevSkillPointAdd
+			"origin"      "1754 -92 -31"
+			"angles"      "42 -21 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_002,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_002,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_003"  //gskSummonDevSkillPointAdd
+			"origin"      "1772 -111 -31"
+			"angles"      "49 -14 -0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_003,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_003,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_004"  //gskSummonDevSkillPointAdd
+			"origin"      "1764 -137 -31"
+			"angles"      "47 3 -0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_004,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_004,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_005"  //gskSummonDevSkillPointAdd
+			"origin"      "1737 -136 -31"
+			"angles"      "40 2 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
+			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_005,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
+			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
+			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
+			
+			"OnUser1"         "!Self,SetHealth,0,21,1,1"
+			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
+			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_005,SetHealth,0,15,1,1"
+			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
+			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
+			"OnTrue"          "!Self,SetHealth,0,6,1,1"
+			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
+			
+			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_006"  //gskSummonGoblin
 			"origin"      "1140 -243 67"
 			"angles"      "33 52 -0"
 			"physdamagescale" "1.0"
@@ -19,7 +193,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_001"  //gskSummonGoblin
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_007"  //gskSummonGoblin
 			"origin"      "1130 -130 99"
 			"angles"      "35 27 -0"
 			"physdamagescale" "1.0"
@@ -32,7 +206,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_002"  //gskSummonGoblin
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_008"  //gskSummonGoblin
 			"origin"      "1187 -266 67"
 			"angles"      "33 64 -0"
 			"physdamagescale" "1.0"
@@ -45,7 +219,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_003"  //gskSummonGoblin
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_009"  //gskSummonGoblin
 			"origin"      "1370 -267 -31"
 			"angles"      "48 108 -0"
 			"physdamagescale" "1.0"
@@ -58,7 +232,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_004"  //gskSummonGoblin
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_010"  //gskSummonGoblin
 			"origin"      "1377 -214 -31"
 			"angles"      "55 115 -0"
 			"physdamagescale" "1.0"
@@ -71,7 +245,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_005"  //gskSummonGoblin
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_011"  //gskSummonGoblin
 			"origin"      "1223 -287 -31"
 			"angles"      "76 70 -0"
 			"physdamagescale" "1.0"
@@ -84,7 +258,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_006"  //gskSummonGoblin
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_012"  //gskSummonGoblin
 			"origin"      "1174 -151 -31"
 			"angles"      "41 11 -0"
 			"physdamagescale" "1.0"
@@ -97,7 +271,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_007"  //gskSummonGoblin
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_013"  //gskSummonGoblin
 			"origin"      "1094 -78 -31"
 			"angles"      "54 57 -0"
 			"physdamagescale" "1.0"
@@ -110,7 +284,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_008"  //gskSummonGoblin
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_014"  //gskSummonGoblin
 			"origin"      "1388 48 -31"
 			"angles"      "63 -126 -0"
 			"physdamagescale" "1.0"
@@ -123,7 +297,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_009"  //gskSummonGoblin
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_015"  //gskSummonGoblin
 			"origin"      "1384 26 -31"
 			"angles"      "67 -130 -0"
 			"physdamagescale" "1.0"
@@ -136,7 +310,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_010"  //gskSummonGoblin
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_016"  //gskSummonGoblin
 			"origin"      "1268 38 -31"
 			"angles"      "67 -64 -0"
 			"physdamagescale" "1.0"
@@ -149,7 +323,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_011"  //gskSummonGoblin
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_017"  //gskSummonGoblin
 			"origin"      "1257 -180 -31"
 			"angles"      "44 58 -0"
 			"physdamagescale" "1.0"
@@ -162,7 +336,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_012"  //gskSummonGoblin
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_018"  //gskSummonGoblin
 			"origin"      "1229 -104 -31"
 			"angles"      "51 29 -0"
 			"physdamagescale" "1.0"
@@ -175,7 +349,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_013"  //gskSummonGoblin
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_019"  //gskSummonGoblin
 			"origin"      "1224 -57 -31"
 			"angles"      "53 8 -0"
 			"physdamagescale" "1.0"
@@ -188,7 +362,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_014"  //gskSummonGoblin
+			"targetname"  "gskSpawn_60_2ndFarieteGoblinsRoom_OK_020"  //gskSummonGoblin
 			"origin"      "1144 -19 -31"
 			"angles"      "38 -7 -0"
 			"physdamagescale" "1.0"
@@ -261,6 +435,53 @@
 				"Template14" "gskSpawn_60_2ndFarieteGoblinsRoom_OK_013"
 
 				"Template15" "gskSpawn_60_2ndFarieteGoblinsRoom_OK_014"
+
+				"Template16" "gskSpawn_60_2ndFarieteGoblinsRoom_OK_015"
+
+			}
+		}
+
+		"modify:entity"
+		{
+			"TargetMarkers"
+			{
+				"id"	"366423"
+			}
+			"add:key"
+			{
+				"OnAddedToInventory" "gskSpawn_60_2ndFarieteGoblinsRoom_OK_BeginAt016,ForceSpawn,,0.000,1,1,"
+			}
+		}
+		
+
+		"add:entity"
+		{
+			"classname" "point_template"
+			"combinability" "1"
+			"spawnflags" "2"
+			"targetname" "gskSpawn_60_2ndFarieteGoblinsRoom_OK_BeginAt016"
+			"origin" "0 0 0"
+		}
+
+		"modify:entity"
+		{
+			"TargetMarkers"
+			{
+				"targetname"	"gskSpawn_60_2ndFarieteGoblinsRoom_OK_BeginAt016"
+			}
+			"add:key"
+			{
+		
+
+				"Template01" "gskSpawn_60_2ndFarieteGoblinsRoom_OK_016"
+
+				"Template02" "gskSpawn_60_2ndFarieteGoblinsRoom_OK_017"
+
+				"Template03" "gskSpawn_60_2ndFarieteGoblinsRoom_OK_018"
+
+				"Template04" "gskSpawn_60_2ndFarieteGoblinsRoom_OK_019"
+
+				"Template05" "gskSpawn_60_2ndFarieteGoblinsRoom_OK_020"
 
 			}
 		}

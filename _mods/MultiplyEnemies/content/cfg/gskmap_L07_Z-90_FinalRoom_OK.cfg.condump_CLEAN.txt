@@ -4,133 +4,175 @@ gskMapMessage For Restoration Mod: The Temple
 gskMapMessage at 00_LUMP_ENTITIES.bin: 'model' '*184','targetname' 'lever.fin.button','origin' '430.06 -887 -338.39','classname' 'func_button','id' '290063','OnPressed' 'lever.fin.button,Lock,,0,-1'
 gskSpawnTriggerAtID 290063
 gskSpawnTriggerType OnPressed
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 0/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 0/25 )
+prop at 446 -800 -400 missing modelname
+prop at 446 -800 -400 missing modelname
+setpos 625.371155 -773.696106 -258.268616;setang 38.089405 -171.742432 0.000759
+setpos 625.371155 -773.696106 -258.268616;setang 38.089405 -171.742432 0.000759
+gskSummonDevSkillPointAdd
+gskSummonDevSkillPointAdd
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 1/25 )
+prop at 461 -777 -400 missing modelname
+prop at 461 -777 -400 missing modelname
+setpos 625.040527 -772.856384 -258.608063;setang 40.729439 -178.474548 0.000490
+setpos 625.040527 -772.856384 -258.608063;setang 40.729439 -178.474548 0.000490
+gskSummonDevSkillPointAdd
+gskSummonDevSkillPointAdd
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 2/25 )
+prop at 489 -765 -400 missing modelname
+prop at 489 -765 -400 missing modelname
+setpos 624.587708 -772.209045 -259.311615;setang 45.943172 176.773270 -0.000101
+setpos 624.587708 -772.209045 -259.311615;setang 45.943172 176.773270 -0.000101
+gskSummonDevSkillPointAdd
+gskSummonDevSkillPointAdd
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 3/25 )
+prop at 502 -789 -400 missing modelname
+prop at 502 -789 -400 missing modelname
+setpos 624.422852 -773.662781 -259.692444;setang 48.648392 -172.930328 -0.000400
+setpos 624.422852 -773.662781 -259.692444;setang 48.648392 -172.930328 -0.000400
+gskSummonDevSkillPointAdd
+gskSummonDevSkillPointAdd
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 4/25 )
+prop at 494 -813 -400 missing modelname
+prop at 494 -813 -400 missing modelname
+setpos 624.890198 -774.873962 -259.311615;setang 45.943153 -163.822739 -0.000102
+setpos 624.890198 -774.873962 -259.311615;setang 45.943153 -163.822739 -0.000102
+gskSummonDevSkillPointAdd
+gskSummonDevSkillPointAdd
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 5/25 )
+prop at 462 -815 -400 missing modelname
+prop at 462 -815 -400 missing modelname
+setpos 625.321716 -774.428223 -258.513550;setang 40.003426 -166.198532 0.000566
+setpos 625.321716 -774.428223 -258.513550;setang 40.003426 -166.198532 0.000566
+gskSummonDevSkillPointAdd
+gskSummonDevSkillPointAdd
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 6/25 )
 prop at 67 -861 -368 missing modelname
 prop at 67 -861 -368 missing modelname
 setpos -15.861818 -796.559143 119.203926;setang 77.846390 -38.047955 -0.000810
 setpos -15.861818 -796.559143 119.203926;setang 77.846390 -38.047955 -0.000810
 gskSummonFacehugger
 gskSummonFacehugger
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 1/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 7/25 )
 prop at -121 -860 -368 missing modelname
 prop at -121 -860 -368 missing modelname
 setpos -31.124672 -796.379761 119.294464;setang 77.318428 -144.638092 -0.000829
 setpos -31.124672 -796.379761 119.294464;setang 77.318428 -144.638092 -0.000829
 gskSummonFacehugger
 gskSummonFacehugger
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 2/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 8/25 )
 prop at -121 -700 -376 missing modelname
 prop at -121 -700 -376 missing modelname
 setpos -30.102417 -784.720886 119.518707;setang 75.932549 136.887726 -0.000922
 setpos -30.102417 -784.720886 119.518707;setang 75.932549 136.887726 -0.000922
 gskSummonFacehugger
 gskSummonFacehugger
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 3/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 9/25 )
 prop at 73 -712 -368 missing modelname
 prop at 73 -712 -368 missing modelname
 setpos -16.164330 -785.436035 119.400467;setang 76.658432 39.669777 -0.000915
 setpos -16.164330 -785.436035 119.400467;setang 76.658432 39.669777 -0.000915
 gskSummonFacehugger
 gskSummonFacehugger
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 4/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 10/25 )
 prop at 76 -789 -368 missing modelname
 prop at 76 -789 -368 missing modelname
 setpos -13.552522 -792.287476 118.835281;setang 79.628174 2.182072 -0.000746
 setpos -13.552522 -792.287476 118.835281;setang 79.628174 2.182072 -0.000746
 gskSummonFacehugger
 gskSummonFacehugger
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 5/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 11/25 )
 prop at -20 -881 -376 missing modelname
 prop at -20 -881 -376 missing modelname
 setpos -24.206511 -800.845642 118.676064;setang 80.816063 -87.247795 -0.000621
 setpos -24.206511 -800.845642 118.676064;setang 80.816063 -87.247795 -0.000621
 gskSummonFacehugger
 gskSummonFacehugger
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 6/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 12/25 )
 prop at -134 -789 -376 missing modelname
 prop at -134 -789 -376 missing modelname
 setpos -32.879719 -790.224854 119.087555;setang 78.440170 179.559952 -0.000784
 setpos -32.879719 -790.224854 119.087555;setang 78.440170 179.559952 -0.000784
 gskSummonFacehugger
 gskSummonFacehugger
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 7/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 13/25 )
 prop at -20 -706 -368 missing modelname
 prop at -20 -706 -368 missing modelname
 setpos -22.405537 -781.866516 118.661385;setang 81.145988 87.820122 -0.000650
 setpos -22.405537 -781.866516 118.661385;setang 81.145988 87.820122 -0.000650
 gskSummonFacehugger
 gskSummonFacehugger
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 8/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 14/25 )
 prop at -15 -546 -400 missing modelname
 prop at -15 -546 -400 missing modelname
 setpos -22.038191 -781.813049 121.124870;setang 65.637695 88.316277 -0.001183
 setpos -22.038191 -781.813049 121.124870;setang 65.637695 88.316277 -0.001183
 gskSummonSpiderRegular
 gskSummonSpiderRegular
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 9/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 15/25 )
 prop at 110 -544 -400 missing modelname
 prop at 110 -544 -400 missing modelname
 setpos -19.099689 -783.322632 121.671066;setang 62.470222 61.585873 -0.001161
 setpos -19.099689 -783.322632 121.671066;setang 62.470222 61.585873 -0.001161
 gskSummonSpiderRegular
 gskSummonSpiderRegular
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 10/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 16/25 )
 prop at 238 -690 -400 missing modelname
 prop at 238 -690 -400 missing modelname
 setpos -14.043298 -789.051880 121.576683;setang 62.536213 21.523863 -0.001163
 setpos -14.043298 -789.051880 121.576683;setang 62.536213 21.523863 -0.001163
 gskSummonSpiderRegular
 gskSummonSpiderRegular
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 11/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 17/25 )
 prop at 238 -856 -400 missing modelname
 prop at 238 -856 -400 missing modelname
 setpos -14.724133 -793.419434 121.515839;setang 63.460033 -13.984009 -0.001168
 setpos -14.724133 -793.419434 121.515839;setang 63.460033 -13.984009 -0.001168
 gskSummonSpiderRegular
 gskSummonSpiderRegular
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 12/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 18/25 )
 prop at 133 -1033 -400 missing modelname
 prop at 133 -1033 -400 missing modelname
 setpos -19.520599 -799.990051 121.673401;setang 61.876316 -56.818226 -0.001155
 setpos -19.520599 -799.990051 121.673401;setang 61.876316 -56.818226 -0.001155
 gskSummonSpiderRegular
 gskSummonSpiderRegular
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 13/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 19/25 )
 prop at 26 -1058 -400 missing modelname
 prop at 26 -1058 -400 missing modelname
 setpos -22.616425 -800.339844 121.519806;setang 63.262089 -79.258034 -0.001184
 setpos -22.616425 -800.339844 121.519806;setang 63.262089 -79.258034 -0.001184
 gskSummonSpiderRegular
 gskSummonSpiderRegular
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 14/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 20/25 )
 prop at -69 -1064 -400 missing modelname
 prop at -69 -1064 -400 missing modelname
 setpos -26.415096 -800.359009 121.528450;setang 62.866165 -99.256088 -0.001181
 setpos -26.415096 -800.359009 121.528450;setang 62.866165 -99.256088 -0.001181
 gskSummonSpiderRegular
 gskSummonSpiderRegular
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 15/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 21/25 )
 prop at -168 -1039 -400 missing modelname
 prop at -168 -1039 -400 missing modelname
 setpos -27.971531 -798.903320 121.753952;setang 61.942337 -120.178200 -0.001160
 setpos -27.971531 -798.903320 121.753952;setang 61.942337 -120.178200 -0.001160
 gskSummonSpiderRegular
 gskSummonSpiderRegular
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 16/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 22/25 )
 prop at -153 -1133 -400 missing modelname
 prop at -153 -1133 -400 missing modelname
 setpos -25.303442 -800.411011 122.609924;setang 55.739677 -110.938934 -0.000937
 setpos -25.303442 -800.411011 122.609924;setang 55.739677 -110.938934 -0.000937
 gskSummonSpiderRegular
 gskSummonSpiderRegular
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 17/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 23/25 )
 prop at 77 -1146 -400 missing modelname
 prop at 77 -1146 -400 missing modelname
 setpos -19.813379 -800.670776 122.632439;setang 55.541733 -74.308945 -0.000925
 setpos -19.813379 -800.670776 122.632439;setang 55.541733 -74.308945 -0.000925
 gskSummonSpiderRegular
 gskSummonSpiderRegular
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 18/19 )
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 24/25 )
 prop at -26 -1144 -400 missing modelname
 prop at -26 -1144 -400 missing modelname
 setpos -22.251467 -801.059326 122.452736;setang 56.729465 -90.676727 -0.000969

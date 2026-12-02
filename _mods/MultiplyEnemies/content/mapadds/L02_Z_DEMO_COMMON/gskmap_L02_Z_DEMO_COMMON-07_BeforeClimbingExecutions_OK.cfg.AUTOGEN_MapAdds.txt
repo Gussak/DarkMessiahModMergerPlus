@@ -37,6 +37,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -48,6 +50,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -59,6 +63,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -70,6 +76,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -81,6 +89,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -92,6 +102,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -103,6 +115,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -114,6 +128,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -125,6 +141,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -136,6 +154,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -147,6 +167,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -158,6 +180,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -169,6 +193,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -180,6 +206,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -191,6 +219,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -202,6 +232,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 		"add:entity"
@@ -213,6 +245,8 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "656"
 		}
 
