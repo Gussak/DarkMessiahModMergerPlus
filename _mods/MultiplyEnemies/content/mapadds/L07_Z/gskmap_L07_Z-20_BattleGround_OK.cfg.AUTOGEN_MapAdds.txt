@@ -6,7 +6,91 @@
 
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_000"  //gskSummonDevCyclope
+			"targetname"  "gskSpawn_20_BattleGround_OK_000"  //gskSummonDevSkillPointAdd
+			"origin"      "700 -64 -210"
+			"angles"      "30 110 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_000,SetHealth,0,13,-1,1,killSelfAfterGivingSkillPoints" 
+			//"OnSpawnNPC" "mm_player_inputs,GiveSkillPoints,1,0,1,1,gskSkillPointAdd"
+			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_20_BattleGround_OK_001"  //gskSummonDevSkillPointAdd
+			"origin"      "694 -81 -210"
+			"angles"      "26 103 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_001,SetHealth,0,13,-1,1,killSelfAfterGivingSkillPoints" 
+			//"OnSpawnNPC" "mm_player_inputs,GiveSkillPoints,1,0,1,1,gskSkillPointAdd"
+			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_20_BattleGround_OK_002"  //gskSummonDevSkillPointAdd
+			"origin"      "686 -63 -210"
+			"angles"      "32 100 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_002,SetHealth,0,13,-1,1,killSelfAfterGivingSkillPoints" 
+			//"OnSpawnNPC" "mm_player_inputs,GiveSkillPoints,1,0,1,1,gskSkillPointAdd"
+			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_20_BattleGround_OK_003"  //gskSummonDevSkillPointAdd
+			"origin"      "678 -83 -210"
+			"angles"      "26 94 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_003,SetHealth,0,13,-1,1,killSelfAfterGivingSkillPoints" 
+			//"OnSpawnNPC" "mm_player_inputs,GiveSkillPoints,1,0,1,1,gskSkillPointAdd"
+			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_20_BattleGround_OK_004"  //gskSummonDevSkillPointAdd
+			"origin"      "672 -67 -210"
+			"angles"      "31 90 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_004,SetHealth,0,13,-1,1,killSelfAfterGivingSkillPoints" 
+			//"OnSpawnNPC" "mm_player_inputs,GiveSkillPoints,1,0,1,1,gskSkillPointAdd"
+			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_20_BattleGround_OK_005"  //gskSummonDevSkillPointAdd
+			"origin"      "661 -86 -210"
+			"angles"      "25 84 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			"OnSpawnNPC" "gskSpawn_20_BattleGround_OK_005,SetHealth,0,13,-1,1,killSelfAfterGivingSkillPoints" 
+			//"OnSpawnNPC" "mm_player_inputs,GiveSkillPoints,1,0,1,1,gskSkillPointAdd"
+			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1"
+			"spawnflags"  "519"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_20_BattleGround_OK_006"  //gskSummonDevCyclope
 			"origin"      "1167 671 -451"
 			"angles"      "46 -6 -0"
 			"physdamagescale" "1.0"
@@ -19,7 +103,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_001"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_007"  //gskSummonGoblin
 			"origin"      "1174 422 -454"
 			"angles"      "67 89 -0"
 			"physdamagescale" "1.0"
@@ -32,7 +116,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_002"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_008"  //gskSummonGoblin
 			"origin"      "958 647 -441"
 			"angles"      "68 5 -0"
 			"physdamagescale" "1.0"
@@ -45,7 +129,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_003"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_009"  //gskSummonGoblin
 			"origin"      "1193 895 -434"
 			"angles"      "67 -94 -0"
 			"physdamagescale" "1.0"
@@ -58,7 +142,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_004"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_010"  //gskSummonGoblin
 			"origin"      "1466 652 -441"
 			"angles"      "62 178 -0"
 			"physdamagescale" "1.0"
@@ -71,7 +155,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_005"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_011"  //gskSummonGoblin
 			"origin"      "1293 518 -453"
 			"angles"      "72 128 -0"
 			"physdamagescale" "1.0"
@@ -84,7 +168,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_006"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_012"  //gskSummonGoblin
 			"origin"      "1048 550 -453"
 			"angles"      "73 42 -0"
 			"physdamagescale" "1.0"
@@ -97,7 +181,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_007"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_013"  //gskSummonGoblin
 			"origin"      "1073 780 -432"
 			"angles"      "74 -48 -0"
 			"physdamagescale" "1.0"
@@ -110,7 +194,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_008"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_014"  //gskSummonGoblin
 			"origin"      "1274 791 -434"
 			"angles"      "74 -128 -0"
 			"physdamagescale" "1.0"
@@ -123,7 +207,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_009"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_015"  //gskSummonGoblin
 			"origin"      "879 518 -450"
 			"angles"      "59 27 -0"
 			"physdamagescale" "1.0"
@@ -136,7 +220,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_010"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_016"  //gskSummonGoblin
 			"origin"      "1029 306 -452"
 			"angles"      "55 68 -0"
 			"physdamagescale" "1.0"
@@ -149,7 +233,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_011"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_017"  //gskSummonGoblin
 			"origin"      "1364 368 -454"
 			"angles"      "58 122 -0"
 			"physdamagescale" "1.0"
@@ -162,7 +246,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_012"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_018"  //gskSummonGoblin
 			"origin"      "1524 514 -454"
 			"angles"      "56 157 -0"
 			"physdamagescale" "1.0"
@@ -175,7 +259,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_013"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_019"  //gskSummonGoblin
 			"origin"      "1531 806 -444"
 			"angles"      "55 -159 -0"
 			"physdamagescale" "1.0"
@@ -188,7 +272,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_014"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_020"  //gskSummonGoblin
 			"origin"      "1429 898 -439"
 			"angles"      "58 -137 -0"
 			"physdamagescale" "1.0"
@@ -201,7 +285,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_015"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_021"  //gskSummonGoblin
 			"origin"      "1187 1000 -449"
 			"angles"      "59 -92 -0"
 			"physdamagescale" "1.0"
@@ -214,7 +298,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_016"  //gskSummonGoblin
+			"targetname"  "gskSpawn_20_BattleGround_OK_022"  //gskSummonGoblin
 			"origin"      "907 835 -435"
 			"angles"      "59 -32 -0"
 			"physdamagescale" "1.0"
@@ -227,7 +311,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_017"  //gskSummonPotionLife
+			"targetname"  "gskSpawn_20_BattleGround_OK_023"  //gskSummonPotionLife
 			"origin"      "1684 910 -63"
 			"angles"      "51 -102 -0"
 			"physdamagescale" "1.0"
@@ -240,7 +324,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_018"  //gskSummonPotionLife
+			"targetname"  "gskSpawn_20_BattleGround_OK_024"  //gskSummonPotionLife
 			"origin"      "1710 931 -63"
 			"angles"      "46 -110 -0"
 			"physdamagescale" "1.0"
@@ -253,7 +337,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_019"  //gskSummonPotionLife
+			"targetname"  "gskSpawn_20_BattleGround_OK_025"  //gskSummonPotionLife
 			"origin"      "1712 886 -63"
 			"angles"      "55 -118 -0"
 			"physdamagescale" "1.0"
@@ -266,7 +350,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_020"  //gskSummonPotionLife
+			"targetname"  "gskSpawn_20_BattleGround_OK_026"  //gskSummonPotionLife
 			"origin"      "1657 880 -63"
 			"angles"      "59 -91 -0"
 			"physdamagescale" "1.0"
@@ -279,7 +363,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_021"  //gskSummonPotionLife
+			"targetname"  "gskSpawn_20_BattleGround_OK_027"  //gskSummonPotionLife
 			"origin"      "1656 933 -63"
 			"angles"      "47 -90 -0"
 			"physdamagescale" "1.0"
@@ -292,7 +376,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_022"  //gskSummonPotionMana
+			"targetname"  "gskSpawn_20_BattleGround_OK_028"  //gskSummonPotionMana
 			"origin"      "1330 904 -63"
 			"angles"      "52 -101 -0"
 			"physdamagescale" "1.0"
@@ -305,7 +389,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_023"  //gskSummonPotionMana
+			"targetname"  "gskSpawn_20_BattleGround_OK_029"  //gskSummonPotionMana
 			"origin"      "1358 938 -63"
 			"angles"      "44 -108 -0"
 			"physdamagescale" "1.0"
@@ -318,7 +402,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_024"  //gskSummonPotionMana
+			"targetname"  "gskSpawn_20_BattleGround_OK_030"  //gskSummonPotionMana
 			"origin"      "1358 892 -63"
 			"angles"      "53 -115 -0"
 			"physdamagescale" "1.0"
@@ -331,7 +415,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_025"  //gskSummonPotionMana
+			"targetname"  "gskSpawn_20_BattleGround_OK_031"  //gskSummonPotionMana
 			"origin"      "1304 935 -63"
 			"angles"      "46 -89 -0"
 			"physdamagescale" "1.0"
@@ -344,7 +428,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_026"  //gskSummonPotionMana
+			"targetname"  "gskSpawn_20_BattleGround_OK_032"  //gskSummonPotionMana
 			"origin"      "1302 883 -63"
 			"angles"      "58 -87 -0"
 			"physdamagescale" "1.0"
@@ -357,7 +441,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_027"  //gskSummonPotionStone
+			"targetname"  "gskSpawn_20_BattleGround_OK_033"  //gskSummonPotionStone
 			"origin"      "982 906 -63"
 			"angles"      "48 -86 -0"
 			"physdamagescale" "1.0"
@@ -370,7 +454,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_028"  //gskSummonPotionStone
+			"targetname"  "gskSpawn_20_BattleGround_OK_034"  //gskSummonPotionStone
 			"origin"      "1009 931 -63"
 			"angles"      "43 -96 -0"
 			"physdamagescale" "1.0"
@@ -383,7 +467,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_029"  //gskSummonPotionStone
+			"targetname"  "gskSpawn_20_BattleGround_OK_035"  //gskSummonPotionStone
 			"origin"      "1009 874 -63"
 			"angles"      "55 -99 -0"
 			"physdamagescale" "1.0"
@@ -396,7 +480,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_030"  //gskSummonPotionStone
+			"targetname"  "gskSpawn_20_BattleGround_OK_036"  //gskSummonPotionStone
 			"origin"      "954 938 -63"
 			"angles"      "41 -78 -0"
 			"physdamagescale" "1.0"
@@ -409,7 +493,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_031"  //gskSummonPotionStone
+			"targetname"  "gskSpawn_20_BattleGround_OK_037"  //gskSummonPotionStone
 			"origin"      "956 877 -63"
 			"angles"      "53 -73 -0"
 			"physdamagescale" "1.0"
@@ -422,7 +506,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_032"  //gskSummonPotionCurePoison
+			"targetname"  "gskSpawn_20_BattleGround_OK_038"  //gskSummonPotionCurePoison
 			"origin"      "2567 674 -399"
 			"angles"      "43 -89 -0"
 			"physdamagescale" "1.0"
@@ -435,7 +519,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_033"  //gskSummonPotionCurePoison
+			"targetname"  "gskSpawn_20_BattleGround_OK_039"  //gskSummonPotionCurePoison
 			"origin"      "2550 645 -399"
 			"angles"      "52 -76 -0"
 			"physdamagescale" "1.0"
@@ -448,7 +532,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_034"  //gskSummonPotionCurePoison
+			"targetname"  "gskSpawn_20_BattleGround_OK_040"  //gskSummonPotionCurePoison
 			"origin"      "2576 628 -399"
 			"angles"      "59 -96 -0"
 			"physdamagescale" "1.0"
@@ -461,7 +545,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_035"  //gskSummonPotionCurePoison
+			"targetname"  "gskSpawn_20_BattleGround_OK_041"  //gskSummonPotionCurePoison
 			"origin"      "2563 607 -399"
 			"angles"      "69 -80 -0"
 			"physdamagescale" "1.0"
@@ -474,7 +558,7 @@
 		}
 		"add:entity"
 		{
-			"targetname"  "gskSpawn_20_BattleGround_OK_036"  //gskSummonPotionCurePoison
+			"targetname"  "gskSpawn_20_BattleGround_OK_042"  //gskSummonPotionCurePoison
 			"origin"      "2580 580 -399"
 			"angles"      "83 -121 -0"
 			"physdamagescale" "1.0"
@@ -661,6 +745,18 @@
 				"Template04" "gskSpawn_20_BattleGround_OK_035"
 
 				"Template05" "gskSpawn_20_BattleGround_OK_036"
+
+				"Template06" "gskSpawn_20_BattleGround_OK_037"
+
+				"Template07" "gskSpawn_20_BattleGround_OK_038"
+
+				"Template08" "gskSpawn_20_BattleGround_OK_039"
+
+				"Template09" "gskSpawn_20_BattleGround_OK_040"
+
+				"Template10" "gskSpawn_20_BattleGround_OK_041"
+
+				"Template11" "gskSpawn_20_BattleGround_OK_042"
 
 			}
 		}
