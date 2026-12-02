@@ -1008,7 +1008,15 @@ function FUNCmapadds() {
 			"model" "models/npc/Necroguard/npc_necroguard.mdl"
 			"additionalequipment"	"weapon_arx_short_sword"
 			"additionalshield" "weapon_mm_shield_necroguard"
-			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding FS_LongRangeView)"'"' >>"$lstrFlAddTmp"
+			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding)"'"' >>"$lstrFlAddTmp"
+			;;
+		mm_npc_create_necro_guard|"gskSummonNecroGuard")
+			bIsNpc=true
+			echo '
+			"classname"   "npc_necro_guard"
+			"model" "models/npc/Necroguard/npc_necroguard.mdl"
+			"additionalequipment"	"weapon_arx_short_sword"
+			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding)"'"' >>"$lstrFlAddTmp"
 			;;
 		mm_npc_create_necromancer|"gskSummonNecromancer")
 			bIsNpc=true
