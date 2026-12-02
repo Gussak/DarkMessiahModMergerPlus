@@ -4,6 +4,7 @@ gskMapMessage For Restoration Mod: The Temple
 gskMapMessage Central combat area
 gskMapMessage at 00_LUMP_ENTITIES.bin: 'origin' '580.502 -82 -161','targetname' 'tuto_physics.planks','classname' 'prop_dynamic','id' '93170','OnBreak' 'tuto_physics.planks,Break,,0,-1',
 gskSpawnTriggerAtID 93170
+gskSpawnPlayerInputsTargetName objectifs_joueur
 gskSpawnTriggerType OnBreak
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 0/43 )
 prop at 700 -64 -211 missing modelname
