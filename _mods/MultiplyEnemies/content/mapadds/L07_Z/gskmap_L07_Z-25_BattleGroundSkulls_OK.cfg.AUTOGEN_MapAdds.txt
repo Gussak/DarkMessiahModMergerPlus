@@ -7,8 +7,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_000"  //gskSummonDevSkeletonPart
-			"origin"      "677 994 -451"
-			"angles"      "40 -51 -0"
+			"origin"      "725 1003 -452"
+			"angles"      "42 -41 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -36,8 +36,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_001"  //gskSummonDevSkeletonPart
-			"origin"      "798 1004 -451"
-			"angles"      "43 -61 -0"
+			"origin"      "638 914 -433"
+			"angles"      "40 -30 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -56,8 +56,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_002"  //gskSummonDevSkeletonPart
-			"origin"      "745 923 -446"
-			"angles"      "45 -51 -0"
+			"origin"      "723 785 -444"
+			"angles"      "47 -22 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -85,8 +85,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_003"  //gskSummonDevSkeletonPart
-			"origin"      "810 866 -446"
-			"angles"      "50 -54 -0"
+			"origin"      "631 562 -444"
+			"angles"      "44 4 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -105,8 +105,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_004"  //gskSummonDevSkeletonPart
-			"origin"      "716 853 -437"
-			"angles"      "46 -44 -0"
+			"origin"      "762 665 -452"
+			"angles"      "52 -9 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -125,8 +125,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_005"  //gskSummonDevSkeletonPart
-			"origin"      "719 786 -443"
-			"angles"      "50 -38 -0"
+			"origin"      "652 409 -448"
+			"angles"      "44 20 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -145,8 +145,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_006"  //gskSummonDevSkeletonPart
-			"origin"      "810 742 -453"
-			"angles"      "56 -41 -0"
+			"origin"      "704 255 -454"
+			"angles"      "43 35 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -174,8 +174,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_007"  //gskSummonDevSkeletonPart
-			"origin"      "855 676 -454"
-			"angles"      "63 -37 -0"
+			"origin"      "841 129 -431"
+			"angles"      "42 53 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -194,8 +194,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_008"  //gskSummonDevSkeletonPart
-			"origin"      "815 653 -454"
-			"angles"      "61 -29 -0"
+			"origin"      "784 -5 -431"
+			"angles"      "36 56 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -223,8 +223,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_009"  //gskSummonDevSkeletonPart
-			"origin"      "761 678 -452"
-			"angles"      "55 -29 -0"
+			"origin"      "1086 71 -431"
+			"angles"      "45 78 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -243,8 +243,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_010"  //gskSummonDevSkeletonPart
-			"origin"      "717 714 -444"
-			"angles"      "51 -30 -0"
+			"origin"      "1224 154 -431"
+			"angles"      "51 94 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -272,8 +272,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_011"  //gskSummonDevSkeletonPart
-			"origin"      "657 708 -436"
-			"angles"      "48 -25 -0"
+			"origin"      "1548 259 -454"
+			"angles"      "49 136 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -292,8 +292,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_012"  //gskSummonDevSkeletonPart
-			"origin"      "657 667 -437"
-			"angles"      "49 -20 -0"
+			"origin"      "1716 176 -431"
+			"angles"      "39 141 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -312,8 +312,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_013"  //gskSummonDevSkeletonPart
-			"origin"      "712 641 -444"
-			"angles"      "53 -20 -0"
+			"origin"      "1871 276 -454"
+			"angles"      "37 155 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -332,8 +332,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_014"  //gskSummonDevSkeletonPart
-			"origin"      "680 578 -443"
-			"angles"      "52 -10 -0"
+			"origin"      "1745 414 -447"
+			"angles"      "44 162 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -361,8 +361,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_015"  //gskSummonDevSkeletonPart
-			"origin"      "690 549 -447"
-			"angles"      "53 -6 -0"
+			"origin"      "1946 475 -445"
+			"angles"      "36 171 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -381,8 +381,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_016"  //gskSummonDevSkeletonPart
-			"origin"      "784 555 -454"
-			"angles"      "61 -9 -0"
+			"origin"      "1927 624 -454"
+			"angles"      "38 -179 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -410,8 +410,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_017"  //gskSummonDevSkeletonPart
-			"origin"      "827 541 -453"
-			"angles"      "65 -6 -0"
+			"origin"      "1989 777 -448"
+			"angles"      "34 -168 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -430,8 +430,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_018"  //gskSummonDevSkeletonPart
-			"origin"      "854 494 -450"
-			"angles"      "67 6 -0"
+			"origin"      "1779 731 -454"
+			"angles"      "44 -168 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -450,8 +450,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_019"  //gskSummonDevSkeletonPart
-			"origin"      "811 463 -452"
-			"angles"      "63 11 -0"
+			"origin"      "1818 839 -443"
+			"angles"      "40 -159 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -479,8 +479,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_020"  //gskSummonDevSkeletonPart
-			"origin"      "710 476 -451"
-			"angles"      "55 6 -0"
+			"origin"      "1691 601 -454"
+			"angles"      "49 180 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -508,8 +508,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_021"  //gskSummonDevSkeletonPart
-			"origin"      "661 472 -450"
-			"angles"      "51 7 -0"
+			"origin"      "1655 766 -452"
+			"angles"      "49 -160 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -528,8 +528,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_022"  //gskSummonDevSkeletonPart
-			"origin"      "653 420 -447"
-			"angles"      "50 14 -0"
+			"origin"      "1663 995 -452"
+			"angles"      "43 -140 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -557,8 +557,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_023"  //gskSummonDevSkeletonPart
-			"origin"      "651 350 -454"
-			"angles"      "49 22 -0"
+			"origin"      "1846 1153 -431"
+			"angles"      "32 -140 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -577,8 +577,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_024"  //gskSummonDevSkeletonPart
-			"origin"      "656 334 -454"
-			"angles"      "50 24 -0"
+			"origin"      "1561 1115 -431"
+			"angles"      "41 -126 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -606,8 +606,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_025"  //gskSummonDevSkeletonPart
-			"origin"      "743 298 -453"
-			"angles"      "53 34 -0"
+			"origin"      "1502 857 -443"
+			"angles"      "50 -95 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -626,8 +626,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_026"  //gskSummonDevSkeletonPart
-			"origin"      "764 320 -451"
-			"angles"      "55 31 -0"
+			"origin"      "1469 1023 -453"
+			"angles"      "42 -91 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -655,8 +655,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_027"  //gskSummonDevSkeletonPart
-			"origin"      "750 360 -451"
-			"angles"      "56 26 -0"
+			"origin"      "1429 1175 -431"
+			"angles"      "35 -88 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -684,8 +684,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_028"  //gskSummonDevSkeletonPart
-			"origin"      "842 359 -447"
-			"angles"      "62 34 -0"
+			"origin"      "1169 1158 -431"
+			"angles"      "38 -83 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -704,8 +704,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_029"  //gskSummonDevSkeletonPart
-			"origin"      "890 306 -451"
-			"angles"      "63 50 -0"
+			"origin"      "766 1190 -431"
+			"angles"      "33 -77 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -733,8 +733,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_030"  //gskSummonDevSkeletonPart
-			"origin"      "866 398 -444"
-			"angles"      "65 29 -0"
+			"origin"      "854 1318 -431"
+			"angles"      "29 -86 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -762,8 +762,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_031"  //gskSummonDevSkeletonPart
-			"origin"      "808 435 -450"
-			"angles"      "62 17 -0"
+			"origin"      "650 1760 -431"
+			"angles"      "21 -59 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -791,8 +791,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_032"  //gskSummonDevSkeletonPart
-			"origin"      "1180 1003 -449"
-			"angles"      "52 -85 -0"
+			"origin"      "647 1732 -431"
+			"angles"      "22 -56 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -820,8 +820,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_033"  //gskSummonDevSkeletonPart
-			"origin"      "1217 931 -438"
-			"angles"      "58 -91 -0"
+			"origin"      "622 1759 -431"
+			"angles"      "20 -55 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -840,8 +840,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_034"  //gskSummonDevSkeletonPart
-			"origin"      "1149 892 -434"
-			"angles"      "60 -76 -0"
+			"origin"      "894 1545 -423"
+			"angles"      "46 -163 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -860,8 +860,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_035"  //gskSummonDevSkeletonPart
-			"origin"      "1099 891 -432"
-			"angles"      "59 -66 -0"
+			"origin"      "823 1442 -431"
+			"angles"      "56 110 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -880,8 +880,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_036"  //gskSummonDevSkeletonPart
-			"origin"      "1113 829 -430"
-			"angles"      "65 -63 -0"
+			"origin"      "759 1426 -431"
+			"angles"      "49 67 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -900,8 +900,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_037"  //gskSummonDevSkeletonPart
-			"origin"      "1217 801 -434"
-			"angles"      "71 -92 -0"
+			"origin"      "780 1437 -431"
+			"angles"      "55 77 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -929,8 +929,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_038"  //gskSummonDevSkeletonPart
-			"origin"      "1333 817 -432"
-			"angles"      "65 -124 -0"
+			"origin"      "2419 604 -399"
+			"angles"      "35 176 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -958,8 +958,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_039"  //gskSummonDevSkeletonPart
-			"origin"      "1377 824 -433"
-			"angles"      "61 -133 -0"
+			"origin"      "2355 628 -402"
+			"angles"      "40 179 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -987,8 +987,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_040"  //gskSummonDevSkeletonPart
-			"origin"      "1417 860 -436"
-			"angles"      "57 -133 -0"
+			"origin"      "2273 645 -402"
+			"angles"      "49 -178 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -1016,8 +1016,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_041"  //gskSummonDevSkeletonPart
-			"origin"      "1435 924 -444"
-			"angles"      "52 -128 -0"
+			"origin"      "2234 628 -402"
+			"angles"      "53 178 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -1045,8 +1045,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_042"  //gskSummonDevSkeletonPart
-			"origin"      "1499 992 -453"
-			"angles"      "46 -129 -0"
+			"origin"      "2181 689 -399"
+			"angles"      "60 -161 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -1074,8 +1074,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_043"  //gskSummonDevSkeletonPart
-			"origin"      "1538 992 -453"
-			"angles"      "45 -133 -0"
+			"origin"      "2070 616 -428"
+			"angles"      "63 174 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -1103,8 +1103,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_044"  //gskSummonDevSkeletonPart
-			"origin"      "1521 922 -447"
-			"angles"      "48 -138 -0"
+			"origin"      "1925 6 -431"
+			"angles"      "25 140 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -1123,8 +1123,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_045"  //gskSummonDevSkeletonPart
-			"origin"      "1459 846 -440"
-			"angles"      "55 -140 -0"
+			"origin"      "1785 145 -431"
+			"angles"      "43 145 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -1152,8 +1152,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_046"  //gskSummonDevSkeletonPart
-			"origin"      "1472 817 -442"
-			"angles"      "56 -146 -0"
+			"origin"      "1501 58 -431"
+			"angles"      "38 59 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -1181,8 +1181,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_047"  //gskSummonDevSkeletonPart
-			"origin"      "1495 788 -443"
-			"angles"      "56 -153 -0"
+			"origin"      "1474 52 -431"
+			"angles"      "36 54 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -1210,8 +1210,8 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_048"  //gskSummonDevSkeletonPart
-			"origin"      "1568 785 -447"
-			"angles"      "50 -158 -0"
+			"origin"      "1310 -2 -431"
+			"angles"      "24 40 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
 			"inertiaScale" "1.0"
@@ -1225,1218 +1225,6 @@
 			"angles" "14 3 17"
 			"health" "15"
 			"physdamagescale" "0.3"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_049"  //gskSummonDevSkeletonPart
-			"origin"      "1579 841 -442"
-			"angles"      "48 -152 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 34 0"
-			"health" "13"
-			"physdamagescale" "0.4"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_050"  //gskSummonDevSkeletonPart
-			"origin"      "1584 887 -437"
-			"angles"      "46 -147 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 116 0"
-			"health" "16"
-			"physdamagescale" "0.6"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_051"  //gskSummonDevSkeletonPart
-			"origin"      "1661 801 -447"
-			"angles"      "44 -161 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "20 117 21"
-			"health" "30"
-			"physdamagescale" "0.5"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_052"  //gskSummonDevSkeletonPart
-			"origin"      "1708 798 -447"
-			"angles"      "42 -163 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 -10 0"
-			"health" "21"
-			"physdamagescale" "0.8"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_053"  //gskSummonDevSkeletonPart
-			"origin"      "1758 831 -445"
-			"angles"      "39 -161 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "32 -9 5"
-			"health" "30"
-			"physdamagescale" "0.7"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_054"  //gskSummonDevSkeletonPart
-			"origin"      "1806 899 -437"
-			"angles"      "37 -134 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 48 0"
-			"health" "30"
-			"physdamagescale" "0.2"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_055"  //gskSummonDevSkeletonPart
-			"origin"      "1828 1000 -453"
-			"angles"      "34 -129 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "37 -55 34"
-			"health" "26"
-			"physdamagescale" "0.1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_056"  //gskSummonDevSkeletonPart
-			"origin"      "1825 845 -441"
-			"angles"      "39 -141 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 154 0"
-			"health" "23"
-			"physdamagescale" "0.4"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_057"  //gskSummonDevSkeletonPart
-			"origin"      "1855 823 -443"
-			"angles"      "39 -145 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "11 51 3"
-			"health" "14"
-			"physdamagescale" "0.3"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_058"  //gskSummonDevSkeletonPart
-			"origin"      "1862 764 -453"
-			"angles"      "41 -152 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 -28 0"
-			"health" "21"
-			"physdamagescale" "0.6"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_059"  //gskSummonDevSkeletonPart
-			"origin"      "1925 778 -447"
-			"angles"      "37 -154 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "35 -27 15"
-			"health" "7"
-			"physdamagescale" "0.5"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_060"  //gskSummonDevSkeletonPart
-			"origin"      "1968 787 -445"
-			"angles"      "34 -155 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "18 149 25"
-			"health" "37"
-			"physdamagescale" "0.5"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_061"  //gskSummonDevSkeletonPart
-			"origin"      "1946 710 -454"
-			"angles"      "38 -162 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 52 0"
-			"health" "17"
-			"physdamagescale" "0.6"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_062"  //gskSummonDevSkeletonPart
-			"origin"      "1849 691 -438"
-			"angles"      "43 -160 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "26 143 13"
-			"health" "38"
-			"physdamagescale" "0.7"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_063"  //gskSummonDevSkeletonPart
-			"origin"      "1812 730 -454"
-			"angles"      "45 -153 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 166 0"
-			"health" "28"
-			"physdamagescale" "0.8"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_064"  //gskSummonDevSkeletonPart
-			"origin"      "1770 728 -454"
-			"angles"      "48 -150 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "10 -167 43"
-			"health" "27"
-			"physdamagescale" "0.1"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_065"  //gskSummonDevSkeletonPart
-			"origin"      "1719 741 -454"
-			"angles"      "51 -143 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 -8 0"
-			"health" "22"
-			"physdamagescale" "0.2"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_066"  //gskSummonDevSkeletonPart
-			"origin"      "1701 763 -452"
-			"angles"      "51 -138 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "11 -45 2"
-			"health" "15"
-			"physdamagescale" "0.3"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_067"  //gskSummonDevSkeletonPart
-			"origin"      "1704 687 -454"
-			"angles"      "55 -150 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 -126 0"
-			"health" "20"
-			"physdamagescale" "0.4"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_068"  //gskSummonDevSkeletonPart
-			"origin"      "1734 618 -454"
-			"angles"      "55 -167 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "26 -163 37"
-			"health" "16"
-			"physdamagescale" "0.5"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_069"  //gskSummonDevSkeletonPart
-			"origin"      "1762 616 -454"
-			"angles"      "52 -167 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 100 0"
-			"health" "34"
-			"physdamagescale" "0.6"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_070"  //gskSummonDevSkeletonPart
-			"origin"      "1799 654 -454"
-			"angles"      "48 -163 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 106 0"
-			"health" "26"
-			"physdamagescale" "0.4"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_071"  //gskSummonDevSkeletonPart
-			"origin"      "1830 622 -454"
-			"angles"      "47 -169 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "24 163 9"
-			"health" "29"
-			"physdamagescale" "0.3"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_072"  //gskSummonDevSkeletonPart
-			"origin"      "1921 592 -454"
-			"angles"      "40 -175 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 40 0"
-			"health" "12"
-			"physdamagescale" "0.2"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_073"  //gskSummonDevSkeletonPart
-			"origin"      "1937 568 -454"
-			"angles"      "40 -178 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "27 97 16"
-			"health" "10"
-			"physdamagescale" "0.1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_074"  //gskSummonDevSkeletonPart
-			"origin"      "1910 452 -440"
-			"angles"      "40 168 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 38 0"
-			"health" "31"
-			"physdamagescale" "0.8"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_075"  //gskSummonDevSkeletonPart
-			"origin"      "1909 451 -427"
-			"angles"      "39 168 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "26 -9 36"
-			"health" "16"
-			"physdamagescale" "0.7"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_076"  //gskSummonDevSkeletonPart
-			"origin"      "1874 476 -443"
-			"angles"      "43 171 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 84 0"
-			"health" "39"
-			"physdamagescale" "0.6"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_077"  //gskSummonDevSkeletonPart
-			"origin"      "1778 487 -450"
-			"angles"      "51 169 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "38 37 43"
-			"health" "19"
-			"physdamagescale" "0.5"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_078"  //gskSummonDevSkeletonPart
-			"origin"      "1758 446 -451"
-			"angles"      "52 161 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 -174 0"
-			"health" "33"
-			"physdamagescale" "0.4"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_079"  //gskSummonDevSkeletonPart
-			"origin"      "1782 414 -447"
-			"angles"      "48 155 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "40 -117 4"
-			"health" "8"
-			"physdamagescale" "0.3"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_080"  //gskSummonDevSkeletonPart
-			"origin"      "1712 388 -399"
-			"angles"      "49 147 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "38 -177 19"
-			"health" "37"
-			"physdamagescale" "0.7"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_081"  //gskSummonDevSkeletonPart
-			"origin"      "1784 304 -454"
-			"angles"      "44 143 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 86 0"
-			"health" "33"
-			"physdamagescale" "0.8"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_082"  //gskSummonDevSkeletonPart
-			"origin"      "1827 275 -454"
-			"angles"      "41 143 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "37 -155 43"
-			"health" "8"
-			"physdamagescale" "0.5"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_083"  //gskSummonDevSkeletonPart
-			"origin"      "1896 262 -454"
-			"angles"      "37 146 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 52 0"
-			"health" "28"
-			"physdamagescale" "0.6"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_084"  //gskSummonDevSkeletonPart
-			"origin"      "1751 249 -454"
-			"angles"      "44 133 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "3 139 38"
-			"health" "27"
-			"physdamagescale" "0.3"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_085"  //gskSummonDevSkeletonPart
-			"origin"      "1695 284 -454"
-			"angles"      "49 131 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 146 0"
-			"health" "8"
-			"physdamagescale" "0.4"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_086"  //gskSummonDevSkeletonPart
-			"origin"      "1703 324 -454"
-			"angles"      "50 137 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "9 33 2"
-			"health" "19"
-			"physdamagescale" "0.1"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_087"  //gskSummonDevSkeletonPart
-			"origin"      "1663 415 -449"
-			"angles"      "59 147 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 -16 0"
-			"health" "24"
-			"physdamagescale" "0.2"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_088"  //gskSummonDevSkeletonPart
-			"origin"      "1707 490 -454"
-			"angles"      "58 167 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "4 -57 41"
-			"health" "30"
-			"physdamagescale" "0.7"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_089"  //gskSummonDevSkeletonPart
-			"origin"      "1576 393 -452"
-			"angles"      "64 125 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 -90 0"
-			"health" "13"
-			"physdamagescale" "0.8"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_090"  //gskSummonDevSkeletonPart
-			"origin"      "1557 376 -448"
-			"angles"      "64 118 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 104 0"
-			"health" "34"
-			"physdamagescale" "0.2"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_091"  //gskSummonDevSkeletonPart
-			"origin"      "1565 288 -454"
-			"angles"      "55 110 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "44 41 5"
-			"health" "38"
-			"physdamagescale" "0.1"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_092"  //gskSummonDevSkeletonPart
-			"origin"      "1505 386 -451"
-			"angles"      "68 104 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 -46 0"
-			"health" "16"
-			"physdamagescale" "0.4"
-			
-			"physdamagescale" "1.0"
-			"ExplodeDamage" "3500"
-			"ExplodeRadius" "100"
-			"trapsecret" "2"
-			"disableshadows" "0"
-			"damagetype" "0"
-			"spawnflags"  "257" //frozen to  prevent they all spawn and explode just after
-			"health" "1"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_093"  //gskSummonDevSkeletonPart
-			"origin"      "1531 467 -454"
-			"angles"      "76 129 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "35 -45 29"
-			"health" "26"
-			"physdamagescale" "0.3"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_094"  //gskSummonDevSkeletonPart
-			"origin"      "1574 504 -454"
-			"angles"      "74 159 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 -52 0"
-			"health" "39"
-			"physdamagescale" "0.6"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_095"  //gskSummonDevSkeletonPart
-			"origin"      "1570 572 -454"
-			"angles"      "76 -167 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_crane.mdl"
-			"angles" "13 -11 16"
-			"health" "28"
-			"physdamagescale" "0.5"
-			
-		}
-		"add:entity"
-		{
-			"targetname"  "gskSpawn_25_BattleGroundSkulls_OK_096"  //gskSummonDevSkeletonPart
-			"origin"      "1541 620 -454"
-			"angles"      "75 -135 -0"
-			"physdamagescale" "1.0"
-			"radiusforrandomattitude" "500"
-			"inertiaScale" "1.0"
-			"fademindist" "-1"
-			"fadescale" "1"
-			"UseSpeedToCalculateSoundVolume" "1"
-			
-			"spawnflags"  "257"
-			"classname" "prop_physics"
-			"model" "models/props/debris/skeleton/cr_skel_thorax.mdl"
-			"angles" "0 14 0"
-			"health" "11"
-			"physdamagescale" "0.8"
 			
 			"physdamagescale" "1.0"
 			"ExplodeDamage" "3500"
@@ -2683,207 +1471,6 @@
 		
 
 				"Template01" "gskSpawn_25_BattleGroundSkulls_OK_048"
-
-				"Template02" "gskSpawn_25_BattleGroundSkulls_OK_049"
-
-				"Template03" "gskSpawn_25_BattleGroundSkulls_OK_050"
-
-				"Template04" "gskSpawn_25_BattleGroundSkulls_OK_051"
-
-				"Template05" "gskSpawn_25_BattleGroundSkulls_OK_052"
-
-				"Template06" "gskSpawn_25_BattleGroundSkulls_OK_053"
-
-				"Template07" "gskSpawn_25_BattleGroundSkulls_OK_054"
-
-				"Template08" "gskSpawn_25_BattleGroundSkulls_OK_055"
-
-				"Template09" "gskSpawn_25_BattleGroundSkulls_OK_056"
-
-				"Template10" "gskSpawn_25_BattleGroundSkulls_OK_057"
-
-				"Template11" "gskSpawn_25_BattleGroundSkulls_OK_058"
-
-				"Template12" "gskSpawn_25_BattleGroundSkulls_OK_059"
-
-				"Template13" "gskSpawn_25_BattleGroundSkulls_OK_060"
-
-				"Template14" "gskSpawn_25_BattleGroundSkulls_OK_061"
-
-				"Template15" "gskSpawn_25_BattleGroundSkulls_OK_062"
-
-				"Template16" "gskSpawn_25_BattleGroundSkulls_OK_063"
-
-			}
-		}
-
-		"modify:entity"
-		{
-			"TargetMarkers"
-			{
-				"id"	"93170"
-			}
-			"add:key"
-			{
-				"OnBreak" "gskSpawn_25_BattleGroundSkulls_OK_BeginAt064,ForceSpawn,,0.000,1,1,"
-			}
-		}
-		
-
-		"add:entity"
-		{
-			"classname" "point_template"
-			"combinability" "1"
-			"spawnflags" "2"
-			"targetname" "gskSpawn_25_BattleGroundSkulls_OK_BeginAt064"
-			"origin" "0 0 0"
-		}
-
-		"modify:entity"
-		{
-			"TargetMarkers"
-			{
-				"targetname"	"gskSpawn_25_BattleGroundSkulls_OK_BeginAt064"
-			}
-			"add:key"
-			{
-		
-
-				"Template01" "gskSpawn_25_BattleGroundSkulls_OK_064"
-
-				"Template02" "gskSpawn_25_BattleGroundSkulls_OK_065"
-
-				"Template03" "gskSpawn_25_BattleGroundSkulls_OK_066"
-
-				"Template04" "gskSpawn_25_BattleGroundSkulls_OK_067"
-
-				"Template05" "gskSpawn_25_BattleGroundSkulls_OK_068"
-
-				"Template06" "gskSpawn_25_BattleGroundSkulls_OK_069"
-
-				"Template07" "gskSpawn_25_BattleGroundSkulls_OK_070"
-
-				"Template08" "gskSpawn_25_BattleGroundSkulls_OK_071"
-
-				"Template09" "gskSpawn_25_BattleGroundSkulls_OK_072"
-
-				"Template10" "gskSpawn_25_BattleGroundSkulls_OK_073"
-
-				"Template11" "gskSpawn_25_BattleGroundSkulls_OK_074"
-
-				"Template12" "gskSpawn_25_BattleGroundSkulls_OK_075"
-
-				"Template13" "gskSpawn_25_BattleGroundSkulls_OK_076"
-
-				"Template14" "gskSpawn_25_BattleGroundSkulls_OK_077"
-
-				"Template15" "gskSpawn_25_BattleGroundSkulls_OK_078"
-
-				"Template16" "gskSpawn_25_BattleGroundSkulls_OK_079"
-
-			}
-		}
-
-		"modify:entity"
-		{
-			"TargetMarkers"
-			{
-				"id"	"93170"
-			}
-			"add:key"
-			{
-				"OnBreak" "gskSpawn_25_BattleGroundSkulls_OK_BeginAt080,ForceSpawn,,0.000,1,1,"
-			}
-		}
-		
-
-		"add:entity"
-		{
-			"classname" "point_template"
-			"combinability" "1"
-			"spawnflags" "2"
-			"targetname" "gskSpawn_25_BattleGroundSkulls_OK_BeginAt080"
-			"origin" "0 0 0"
-		}
-
-		"modify:entity"
-		{
-			"TargetMarkers"
-			{
-				"targetname"	"gskSpawn_25_BattleGroundSkulls_OK_BeginAt080"
-			}
-			"add:key"
-			{
-		
-
-				"Template01" "gskSpawn_25_BattleGroundSkulls_OK_080"
-
-				"Template02" "gskSpawn_25_BattleGroundSkulls_OK_081"
-
-				"Template03" "gskSpawn_25_BattleGroundSkulls_OK_082"
-
-				"Template04" "gskSpawn_25_BattleGroundSkulls_OK_083"
-
-				"Template05" "gskSpawn_25_BattleGroundSkulls_OK_084"
-
-				"Template06" "gskSpawn_25_BattleGroundSkulls_OK_085"
-
-				"Template07" "gskSpawn_25_BattleGroundSkulls_OK_086"
-
-				"Template08" "gskSpawn_25_BattleGroundSkulls_OK_087"
-
-				"Template09" "gskSpawn_25_BattleGroundSkulls_OK_088"
-
-				"Template10" "gskSpawn_25_BattleGroundSkulls_OK_089"
-
-				"Template11" "gskSpawn_25_BattleGroundSkulls_OK_090"
-
-				"Template12" "gskSpawn_25_BattleGroundSkulls_OK_091"
-
-				"Template13" "gskSpawn_25_BattleGroundSkulls_OK_092"
-
-				"Template14" "gskSpawn_25_BattleGroundSkulls_OK_093"
-
-				"Template15" "gskSpawn_25_BattleGroundSkulls_OK_094"
-
-				"Template16" "gskSpawn_25_BattleGroundSkulls_OK_095"
-
-			}
-		}
-
-		"modify:entity"
-		{
-			"TargetMarkers"
-			{
-				"id"	"93170"
-			}
-			"add:key"
-			{
-				"OnBreak" "gskSpawn_25_BattleGroundSkulls_OK_BeginAt096,ForceSpawn,,0.000,1,1,"
-			}
-		}
-		
-
-		"add:entity"
-		{
-			"classname" "point_template"
-			"combinability" "1"
-			"spawnflags" "2"
-			"targetname" "gskSpawn_25_BattleGroundSkulls_OK_BeginAt096"
-			"origin" "0 0 0"
-		}
-
-		"modify:entity"
-		{
-			"TargetMarkers"
-			{
-				"targetname"	"gskSpawn_25_BattleGroundSkulls_OK_BeginAt096"
-			}
-			"add:key"
-			{
-		
-
-				"Template01" "gskSpawn_25_BattleGroundSkulls_OK_096"
 
 			}
 		}

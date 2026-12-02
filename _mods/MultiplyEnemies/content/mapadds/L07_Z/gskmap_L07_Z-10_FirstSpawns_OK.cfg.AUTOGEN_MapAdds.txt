@@ -355,6 +355,58 @@
 			"classname" "item_food_bread02_row"
 			"spawnflags"  "256"
 		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_10_FirstSpawns_OK_029"  //gskSummonPotionLife
+			"origin"      "321 -183 -187"
+			"angles"      "56 150 -0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "item_potion_life"
+			"model" "models/items/provisions/potions/Life_potion.mdl"
+			"angles"      "0 150 0"
+			"spawnflags"  "256"
+			"origin"      "321 -183 -182"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_10_FirstSpawns_OK_030"  //gskSummonPotionLife
+			"origin"      "296 -184 -187"
+			"angles"      "62 139 -0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "item_potion_life"
+			"model" "models/items/provisions/potions/Life_potion.mdl"
+			"angles"      "0 139 0"
+			"spawnflags"  "256"
+			"origin"      "296 -184 -182"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_10_FirstSpawns_OK_031"  //gskSummonPotionLife
+			"origin"      "325 -161 -187"
+			"angles"      "58 163 -0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "item_potion_life"
+			"model" "models/items/provisions/potions/Life_potion.mdl"
+			"angles"      "0 163 0"
+			"spawnflags"  "256"
+			"origin"      "325 -161 -182"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_10_FirstSpawns_OK_032"  //gskSummonPotionMana
+			"origin"      "306 249 -187"
+			"angles"      "32 -148 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "item_potion_mana"
+			"model" "models/items/provisions/potions/Mana_potion.mdl"
+			"angles"      "0 -148 0"
+			"spawnflags"  "256"
+			"origin"      "306 249 -182"
+		}
 
 	}
 }
