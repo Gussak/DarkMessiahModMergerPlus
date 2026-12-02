@@ -1246,13 +1246,14 @@ function FUNCmapadds() {
 			"model" "models/npc/crow/npc_crow.mdl"
 			"spawnflags"  "'"$(FUNCspawnFlags NPC)"'"' >>"$lstrFlAddTmp"
 			;;
-		"gskSummonDevSkillPointAdd")
+		"gskSummonDevSkillPointAdd") # a spider mini, that attacks the player and is placed just to do that, will most probably be killed.
 			#unable to make it self kill after a short time with ex.: "OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
 			if [[ -z "$strSpawnPlayerInputsTargetName" ]];then
 				bWarnPlayerInputsNmNotSet=true
 			fi
 			bIsNpc=true
-			lnYDisplacement=300 #so they fall and die
+			lnYDisplacement=5
+			#fail, they glue on ceiling or walls or just dont die falling... lnYDisplacement=300 #so they fall and die
 			echo '
 			"classname" "npc_spider_mini"
 			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"

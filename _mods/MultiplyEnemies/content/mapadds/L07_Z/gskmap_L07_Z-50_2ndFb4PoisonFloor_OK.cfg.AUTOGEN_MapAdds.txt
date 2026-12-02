@@ -15,7 +15,7 @@
 			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
 			"spawnflags"  "516"
-			"origin"      "534 1350 269"
+			"origin"      "534 1350 -26"
 		}
 		"add:entity"
 		{
@@ -28,7 +28,7 @@
 			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
 			"spawnflags"  "516"
-			"origin"      "501 1351 269"
+			"origin"      "501 1351 -26"
 		}
 		"add:entity"
 		{
@@ -41,7 +41,7 @@
 			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
 			"spawnflags"  "516"
-			"origin"      "487 1329 269"
+			"origin"      "487 1329 -26"
 		}
 		"add:entity"
 		{
@@ -54,7 +54,7 @@
 			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
 			"spawnflags"  "516"
-			"origin"      "502 1304 269"
+			"origin"      "502 1304 -26"
 		}
 		"add:entity"
 		{
@@ -67,7 +67,7 @@
 			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
 			"spawnflags"  "516"
-			"origin"      "530 1303 269"
+			"origin"      "530 1303 -26"
 		}
 		"add:entity"
 		{
@@ -80,7 +80,7 @@
 			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
 			"spawnflags"  "516"
-			"origin"      "543 1325 269"
+			"origin"      "543 1325 -26"
 		}
 		"add:entity"
 		{
