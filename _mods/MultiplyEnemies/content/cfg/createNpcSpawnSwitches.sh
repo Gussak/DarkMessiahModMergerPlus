@@ -1210,17 +1210,6 @@ function FUNCmapadds() {
 			"model" "models/Items/Weapons/Club/Club.mdl"
 			"spawnflags"  "'"$(FUNCspawnFlags OBJ)"'"' >>"$lstrFlAddTmp"
 			;;
-		#"gskSkillPointAdd") #TODO doesnt work....
-			##"targetname" "'"${lstrTargetName}"'_gskGive1SkillPoint"
-			#echo '
-			#"classname" "npc_spider_mini"
-			#"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
-			#"connections"
-			#{
-				#"OnDeath" "mm_player_inputs,GiveSkillPoints,1,0,1,1,gskmap"
-			#}
-			#"spawnflags"  "'"$(FUNCspawnFlags)"'"' >>"$lstrFlAddTmp"
-			#;;
 		"gskSummonCoin")
 			echo '
 			"classname" "prop_physics"
@@ -1246,6 +1235,16 @@ function FUNCmapadds() {
 			echo '
 			"classname" "npc_crow"
 			"model" "models/npc/crow/npc_crow.mdl"
+			"spawnflags"  "'"$(FUNCspawnFlags NPC)"'"' >>"$lstrFlAddTmp"
+			;;
+		"gskSummonDevSkillPointAdd")
+			bIsNpc=true
+			echo '
+			"classname" "npc_crow"
+			"model" "models/npc/crow/npc_crow.mdl"
+			"OnSpawnNPC" "'"${lstrTargetName}"',SetHealth,0,13,-1,1,killSelfAfterGivingSkillPoints" 
+			//"OnSpawnNPC" "mm_player_inputs,GiveSkillPoints,1,0,1,1,gskSkillPointAdd"
+			"OnDeath" "Player_Input,GiveSkillPoints,1,0,-1"
 			"spawnflags"  "'"$(FUNCspawnFlags NPC)"'"' >>"$lstrFlAddTmp"
 			;;
 		"gskSummonSeagull")
