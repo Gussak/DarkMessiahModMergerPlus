@@ -1,0 +1,59 @@
+"mapadd_keyvalues"
+{
+	"PreInitialize"
+	{	
+		
+		//////////////////////////////////////////////////
+		// Control NPCs TODO: is failing, just select the NPC and use npc_go :P. Just use +gskNpcMarkedGoThere
+		//"add:entity"
+		//{
+			//"classname" "info_target"
+			//"targetname" "Leanna.lead.01.goal"
+			//"combinability" "1"
+			//"angles" "0 0 0"
+			//"origin" "0 0 0"
+		//}
+		//"add:entity"
+		//{
+			//"classname" "ai_goal_lead"
+			//"targetname" "Leanna.lead.01"
+			//"combinability" "1"
+			//"LeadDistance" "128"
+			//"RetrieveDistance" "196"
+			//"Retrieve" "1"
+			//"ComingBackWaitForSpeak" "1"
+			//"RetrieveWaitForSpeak" "1"
+			//"spawnflags" "4"
+			//"actor" "npc_leanna"
+			//"goal" "Leanna.lead.01.goal"
+			//"Run" "1"
+			//"origin" "0 0 0"
+		//}
+		//"add:entity"
+		//{
+			//"classname" "info_target"
+			//"combinability" "1"
+			//"angles" "0 0 0"
+			//"targetname" "Leanna.lead.02.goal"
+			//"origin" "0 0 0"
+		//}
+		//"add:entity"
+		//{
+			//"classname" "ai_goal_lead"
+			//"goal" "Leanna.lead.02.goal"
+			//"combinability" "1"
+			//"LeadDistance" "128"
+			//"RetrieveDistance" "196"
+			//"Retrieve" "1"
+			//"ComingBackWaitForSpeak" "1"
+			//"RetrieveWaitForSpeak" "1"
+			//"spawnflags" "4"
+			//"targetname" "Leanna.lead.02"
+			//"actor" "npc_leanna"
+			//"Run" "1"
+			//"origin" "0 0 0"
+		//}
+		
+	}
+}
+
