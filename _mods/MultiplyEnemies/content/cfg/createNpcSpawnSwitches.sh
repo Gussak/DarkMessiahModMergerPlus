@@ -457,6 +457,7 @@ function FUNCspawnFlags() { #help based on https://developer.valvesoftware.com/w
 				FS_AvoidPlayerPath) ((lnFlags+=4096))&&: ;; #wont push the player
 				FS_DontDropWeapons) ((lnFlags+=8192))&&: ;; #wont drop equipped weapon
 				FS_TANK) ((lnFlags+=16384))&&: ;; #cant be pushed
+				FS_NoIgnitable) ((lnFlags+=524288))&&: ;; #wont catch fire
 				*) FUNCexit 1 "unrecognized (not implemented here?) spawnflag '$lstrFlagAdd'";;
 			esac
 		done
@@ -891,6 +892,8 @@ function FUNCmapadds() {
 			"classname"   "npc_human_guard"
 			"model" "models/npc/guard/npc_guard.mdl"
 			"additionalequipment" "weapon_arx_short_sword"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_LongRangeView)"'"' >>"$lstrFlAddTmp"
 			;; 
 		"+gskSummonGuardMini")
@@ -903,6 +906,8 @@ function FUNCmapadds() {
 			//does this even exist? "modelscale" "0.30"
 			//fail too "scale" "0.30"
 			//this just drops near him "additionalequipment" "weapon_arx_short_sword"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_LongRangeView)"'"' >>"$lstrFlAddTmp"
 			;; 
 		"+gskSummonGuardBow")
@@ -914,6 +919,8 @@ function FUNCmapadds() {
 			"rangeweapon" "weapon_arxcrossbow"
 			"QuiverModel" "models/items/weapons/Quiver_guard/quiver_guard.mdl"
 			"QuiverAmmo" "8"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_LongRangeView)"'"' >>"$lstrFlAddTmp"
 			;; 
 		"+gskSummonGuardShield")
@@ -926,6 +933,8 @@ function FUNCmapadds() {
 			//"rangeweapon" "weapon_arxcrossbow" //he cant shoot while the shield is on his hand
 			//"QuiverModel" "models/items/weapons/Quiver_guard/quiver_guard.mdl"
 			//"QuiverAmmo" "8"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding FS_LongRangeView)"'"' >>"$lstrFlAddTmp"
 			;; 
 		"+gskSummonWizard") #mm_npc_create_wizard
@@ -934,13 +943,17 @@ function FUNCmapadds() {
 			"classname"   "npc_wizard"
 			"model" "models/NPC/Wizard/Npc_Wizard.mdl"
 			"additionalequipment" "weapon_mm_staff_wood"
-			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding FS_LongRangeView)"'"' >>"$lstrFlAddTmp"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
+			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding FS_LongRangeView FS_AvoidPlayerPath)"'"' >>"$lstrFlAddTmp"
 			;; 
 		"+gskSummonVillager")
 			bIsNpc=true
 			echo '
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding)"'"' >>"$lstrFlAddTmp"
 			;; 
 		"+gskSummonVillagerFem")
@@ -948,14 +961,20 @@ function FUNCmapadds() {
 			echo '
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding)"'"' >>"$lstrFlAddTmp"
 			;;
-		mm_npc_create_Leanna|"gskSummonDevLeanna") #mainly for challenge maps where you save her in the end, not meant for normal gameplay
+		mm_npc_create_Leanna|"gskSummonDevLeanna") #mainly for challenge maps where you save her in the end, not meant for normal gameplay. TODO: I cant find a way to let her attack/defend self, so upped HP to 10000
 			bIsNpc=true
 			echo '
 			"classname" "npc_Leanna"
 			"model" "models/NPC/Leanna/Npc_Leanna.mdl"
-			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding FS_LongRangeView)"'"' >>"$lstrFlAddTmp"
+			"health" "10000"
+			"healthreferencevalue" "10000"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
+			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding FS_LongRangeView FS_NoIgnitable FS_AvoidPlayerPath)"'"' >>"$lstrFlAddTmp"
 			;;
 		mm_npc_create_necro_guard_bow|"gskSummonNecroGuardBow")
 			bIsNpc=true
@@ -1246,9 +1265,14 @@ function FUNCmapadds() {
 			"fadescale" "1"
 			"spawnflags"  "'"$(FUNCspawnFlags OBJ)"'"' >>"$lstrFlAddTmp"
 			;;
-		"gskSummonSim"*"_stool01") #hack simulated spawn of special useful things, see below at `"gskSummon_"*)` as this is replacing a food item
+		"gskSummonSim"*"_stool01") #hack simulated spawn of special useful things, see below at `"gskSummon_"*)` as this is replacing a food item. Check at _mods/SummonUsefulItems/content/cfg/gskSummonSimulatedThings.cfg the correct classname to use.
 			echo '
 			"classname" "item_food_leek03"
+			"spawnflags"  "'"$(FUNCspawnFlags OBJ)"'"' >>"$lstrFlAddTmp"
+			;;
+		"gskSummonSim"*"_barrel01") #hack simulated spawn of special useful things, see below at `"gskSummon_"*)` as this is replacing a food item. Check at _mods/SummonUsefulItems/content/cfg/gskSummonSimulatedThings.cfg the correct classname to use.
+			echo '
+			"classname" "item_food_bread02_row"
 			"spawnflags"  "'"$(FUNCspawnFlags OBJ)"'"' >>"$lstrFlAddTmp"
 			;;
 		"gskSummonDevNpcNavigatePoint") #helps NPCs navigate (mainly when converting multiplayer to singleplayer maps). TODO spawn something static not collider too to help know where they were placed already, may be a skull rotated weirdly? or the bread doug.

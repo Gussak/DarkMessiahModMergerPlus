@@ -13,7 +13,11 @@
 			"radiusforrandomattitude" "500"
 			"classname" "npc_Leanna"
 			"model" "models/NPC/Leanna/Npc_Leanna.mdl"
-			"spawnflags"  "783"
+			"health" "10000"
+			"healthreferencevalue" "10000"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
+			"spawnflags"  "529167"
 		}
 		"add:entity"
 		{
@@ -340,6 +344,16 @@
 			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"spawnflags"  "519"
 			"origin"      "446 203 -182"
+		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_10_FirstSpawns_OK_028"  //gskSummonSim001_barrel01
+			"origin"      "57 -273 -399"
+			"angles"      "62 -97 0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			"classname" "item_food_bread02_row"
+			"spawnflags"  "256"
 		}
 
 	}
