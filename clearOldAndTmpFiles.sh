@@ -5,6 +5,17 @@
 while [[ ! -f "./allMergerScriptsGenericConfig.sh" ]];do cd ..;done; source "./allMergerScriptsGenericConfig.sh"; FUNCminiModInit "$@"
 
 (
+	cd "${strPathMainModFolder}/_mods/MultiplyEnemies/content/cfg"
+	FUNCtrash \
+		"gskmap_"*".cfg.condump_CLEAN.txt."*".bkp" \
+		"gskmap_"*".cfg.condump_CLEAN.txt.TMP.txt" \
+		"gskmap_"*".cfg.condump_CLEAN.txt.NEW.txt" \
+		"gskmap_"*".cfg.condump.txt" \
+		"gskmap_"*".cfg.condump.txt."*".bkp" \
+		"gskmap_"*".cfg."*".bkp"
+)
+
+(
 	if [[ -d "${strGameInstallMainFolder}/${strGameSubRelatFolderWriteAllHere}" ]];then
 		cd "${strGameInstallMainFolder}/${strGameSubRelatFolderWriteAllHere}"
 	else
@@ -30,3 +41,4 @@ while [[ ! -f "./allMergerScriptsGenericConfig.sh" ]];do cd ..;done; source "./a
 		done
 	fi
 )
+
