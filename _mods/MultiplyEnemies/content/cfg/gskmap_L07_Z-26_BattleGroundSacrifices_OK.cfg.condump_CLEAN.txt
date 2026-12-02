@@ -1,0 +1,147 @@
+map     :  l07_z at: 60 x, -285 y, -276 z
+map     :  l07_z at: 60 x, -285 y, -276 z
+gskMapMessage For Restoration Mod: The Temple
+gskMapMessage Central combat area
+gskMapMessage at 00_LUMP_ENTITIES.bin: 'origin' '580.502 -82 -161','targetname' 'tuto_physics.planks','classname' 'prop_dynamic','id' '93170','OnBreak' 'tuto_physics.planks,Break,,0,-1',
+gskSpawnTriggerAtID 93170
+gskSpawnTriggerType OnBreak
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 0/20 )
+prop at 719 639 368 missing modelname
+prop at 719 639 368 missing modelname
+setpos 812.911194 630.019531 577.122559;setang 65.835701 174.723373 -0.001186
+setpos 812.911194 630.019531 577.122559;setang 65.835701 174.723373 -0.001186
++gskSummonVillagerFem
++gskSummonVillagerFem
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 1/20 )
+prop at 719 702 368 missing modelname
+prop at 719 702 368 missing modelname
+setpos 863.913086 903.265259 563.547058;setang 38.252644 -125.878769 0.000742
+setpos 863.913086 903.265259 563.547058;setang 38.252644 -125.878769 0.000742
++gskSummonVillagerFem
++gskSummonVillagerFem
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 2/20 )
+prop at 718 759 368 missing modelname
+prop at 718 759 368 missing modelname
+setpos 862.686157 903.649170 562.846313;setang 43.598713 -134.921127 0.000171
+setpos 862.686157 903.649170 562.846313;setang 43.598713 -134.921127 0.000171
++gskSummonVillagerFem
++gskSummonVillagerFem
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 3/20 )
+prop at 716 814 368 missing modelname
+prop at 716 814 368 missing modelname
+setpos 861.246826 904.795532 562.148804;setang 48.613659 -147.856766 -0.000396
+setpos 861.246826 904.795532 562.148804;setang 48.613659 -147.856766 -0.000396
++gskSummonVillagerFem
++gskSummonVillagerFem
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 4/20 )
+prop at 716 869 368 missing modelname
+prop at 716 869 368 missing modelname
+setpos 860.001770 906.987488 561.593872;setang 52.440681 -165.214264 -0.000738
+setpos 860.001770 906.987488 561.593872;setang 52.440681 -165.214264 -0.000738
++gskSummonVillagerFem
++gskSummonVillagerFem
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 5/20 )
+prop at 719 582 368 missing modelname
+prop at 719 582 368 missing modelname
+setpos 877.516968 414.066559 563.293030;setang 40.232796 133.471115 0.000540
+setpos 877.516968 414.066559 563.293030;setang 40.232796 133.471115 0.000540
++gskSummonVillagerFem
++gskSummonVillagerFem
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 6/20 )
+prop at 718 522 368 missing modelname
+prop at 718 522 368 missing modelname
+setpos 876.132263 413.148773 562.611694;setang 45.314747 145.416824 -0.000040
+setpos 876.132263 413.148773 562.611694;setang 45.314747 145.416824 -0.000040
++gskSummonVillagerFem
++gskSummonVillagerFem
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 7/20 )
+prop at 716 469 368 missing modelname
+prop at 716 469 368 missing modelname
+setpos 874.929260 411.447815 562.092285;setang 49.009666 160.135345 -0.000435
+setpos 874.929260 411.447815 562.092285;setang 49.009666 160.135345 -0.000435
++gskSummonVillagerFem
++gskSummonVillagerFem
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 8/20 )
+prop at 718 412 368 missing modelname
+prop at 718 412 368 missing modelname
+setpos 874.299622 408.834412 561.806519;setang 50.989124 178.813766 -0.000602
+setpos 874.299622 408.834412 561.806519;setang 50.989124 178.813766 -0.000602
++gskSummonVillagerFem
++gskSummonVillagerFem
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 9/20 )
+prop at 716 378 368 missing modelname
+prop at 716 378 368 missing modelname
+setpos 874.484619 407.170135 561.911865;setang 50.263332 -169.636444 -0.000546
+setpos 874.484619 407.170135 561.911865;setang 50.263332 -169.636444 -0.000546
++gskSummonVillager
++gskSummonVillager
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 10/20 )
+prop at 716 441 368 missing modelname
+prop at 716 441 368 missing modelname
+setpos 874.502197 410.246643 561.911865;setang 50.263321 168.979553 -0.000546
+setpos 874.502197 410.246643 561.911865;setang 50.263321 168.979553 -0.000546
++gskSummonVillager
++gskSummonVillager
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 11/20 )
+prop at 716 499 368 missing modelname
+prop at 716 499 368 missing modelname
+setpos 875.561890 412.475281 562.382202;setang 46.964237 151.687103 -0.000226
+setpos 875.561890 412.475281 562.382202;setang 46.964237 151.687103 -0.000226
++gskSummonVillager
++gskSummonVillager
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 12/20 )
+prop at 719 556 368 missing modelname
+prop at 719 556 368 missing modelname
+setpos 876.954102 413.789398 562.997192;setang 42.476852 137.959045 0.000299
+setpos 876.954102 413.789398 562.997192;setang 42.476852 137.959045 0.000299
++gskSummonVillager
++gskSummonVillager
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 13/20 )
+prop at 715 616 368 missing modelname
+prop at 715 616 368 missing modelname
+setpos 910.797852 558.995483 523.386536;setang 37.262878 163.897354 0.000840
+setpos 910.797852 558.995483 523.386536;setang 37.262878 163.897354 0.000840
++gskSummonVillager
++gskSummonVillager
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 14/20 )
+prop at 716 668 368 missing modelname
+prop at 716 668 368 missing modelname
+setpos 892.875916 855.270874 488.039703;setang 24.986822 -133.402115 0.001870
+setpos 892.875916 855.270874 488.039703;setang 24.986822 -133.402115 0.001870
++gskSummonVillager
++gskSummonVillager
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 15/20 )
+prop at 715 728 368 missing modelname
+prop at 715 728 368 missing modelname
+setpos 891.801147 855.807251 487.654633;setang 28.682835 -144.094177 0.001586
+setpos 891.801147 855.807251 487.654633;setang 28.682835 -144.094177 0.001586
++gskSummonVillager
++gskSummonVillager
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 16/20 )
+prop at 715 784 368 missing modelname
+prop at 715 784 368 missing modelname
+setpos 890.728699 856.908630 487.271393;setang 32.114872 -157.426361 0.001305
+setpos 890.728699 856.908630 487.271393;setang 32.114872 -157.426361 0.001305
++gskSummonVillager
++gskSummonVillager
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 17/20 )
+prop at 717 842 368 missing modelname
+prop at 717 842 368 missing modelname
+setpos 890.006958 858.771423 487.008118;setang 34.358913 -174.388458 0.001109
+setpos 890.006958 858.771423 487.008118;setang 34.358913 -174.388458 0.001109
++gskSummonVillager
++gskSummonVillager
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 18/20 )
+prop at 714 904 368 missing modelname
+prop at 714 904 368 missing modelname
+setpos 890.285828 861.020691 487.140991;setang 33.236897 166.405624 0.001208
+setpos 890.285828 861.020691 487.140991;setang 33.236897 166.405624 0.001208
++gskSummonVillager
++gskSummonVillager
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 19/20 )
+prop at 624 646 368 missing modelname
+prop at 624 646 368 missing modelname
+setpos 821.013428 655.260498 613.572937;setang 51.187168 -177.292358 -0.000636
+setpos 821.013428 655.260498 613.572937;setang 51.187168 -177.292358 -0.000636
++gskSummonNecromancerLord
++gskSummonNecromancerLord

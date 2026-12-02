@@ -1,0 +1,139 @@
+map     :  l07_z at: 60 x, -285 y, -276 z
+map     :  l07_z at: 60 x, -285 y, -276 z
+gskMapMessage For Restoration Mod: The Temple
+gskMapMessage at 00_LUMP_ENTITIES.bin: 'model' '*209','targetname' 'trigger_plafond_tombant_01','origin' '2177 -796 -225','classname' 'trigger_multiple','id' '642110','OnStartTouch' 'plafond_tombant_door,Close,,0,-1',
+gskSpawnTriggerAtID 642110
+gskSpawnTriggerType OnStartTouch
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 0/19 )
+prop at 482 -971 -400 missing modelname
+prop at 482 -971 -400 missing modelname
+setpos 779.540039 -907.840515 -242.508301;setang 27.362873 -167.950043 0.001690
+setpos 779.540039 -907.840515 -242.508301;setang 27.362873 -167.950043 0.001690
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 1/19 )
+prop at 476 -930 -400 missing modelname
+prop at 476 -930 -400 missing modelname
+setpos 779.424805 -907.042847 -242.508286;setang 27.362873 -175.606110 0.001690
+setpos 779.424805 -907.042847 -242.508286;setang 27.362873 -175.606110 0.001690
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 2/19 )
+prop at 476 -889 -400 missing modelname
+prop at 476 -889 -400 missing modelname
+setpos 779.416870 -906.237061 -242.508286;setang 27.362873 176.737854 0.001690
+setpos 779.416870 -906.237061 -242.508286;setang 27.362873 176.737854 0.001690
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 3/19 )
+prop at 473 -850 -400 missing modelname
+prop at 473 -850 -400 missing modelname
+setpos 779.566284 -905.523987 -242.452972;setang 26.834866 169.807846 0.001731
+setpos 779.566284 -905.523987 -242.452972;setang 26.834866 169.807846 0.001731
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 4/19 )
+prop at 474 -813 -400 missing modelname
+prop at 474 -813 -400 missing modelname
+setpos 878.446899 -784.709229 -202.589783;setang 25.976864 -176.068100 0.001796
+setpos 878.446899 -784.709229 -202.589783;setang 25.976864 -176.068100 0.001796
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 5/19 )
+prop at 480 -764 -400 missing modelname
+prop at 480 -764 -400 missing modelname
+setpos 878.399353 -784.011902 -202.623672;setang 26.306864 177.133896 0.001771
+setpos 878.399353 -784.011902 -202.623672;setang 26.306864 177.133896 0.001771
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 6/19 )
+prop at 473 -723 -400 missing modelname
+prop at 473 -723 -400 missing modelname
+setpos 878.528931 -783.454346 -202.562836;setang 25.712854 171.589905 0.001816
+setpos 878.528931 -783.454346 -202.562836;setang 25.712854 171.589905 0.001816
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 7/19 )
+prop at 561 -605 -400 missing modelname
+prop at 561 -605 -400 missing modelname
+setpos 878.902771 -781.308655 -202.853241;setang 28.484875 150.931778 0.001602
+setpos 878.902771 -781.308655 -202.853241;setang 28.484875 150.931778 0.001602
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 8/19 )
+prop at 559 -648 -400 missing modelname
+prop at 559 -648 -400 missing modelname
+setpos 878.484070 -781.863831 -202.975418;setang 29.606865 157.201736 0.001514
+setpos 878.484070 -781.863831 -202.975418;setang 29.606865 157.201736 0.001514
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 9/19 )
+prop at 562 -681 -400 missing modelname
+prop at 562 -681 -400 missing modelname
+setpos 878.177063 -782.336548 -203.092789;setang 30.662882 162.151657 0.001427
+setpos 878.177063 -782.336548 -203.092789;setang 30.662882 162.151657 0.001427
+gskSummonNecroGuardBow
+gskSummonNecroGuardBow
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 10/19 )
+prop at 1253 -776 -400 missing modelname
+prop at 1253 -776 -400 missing modelname
+setpos 1592.840332 -795.447693 -199.421738;setang 30.530821 176.773560 0.001438
+setpos 1592.840332 -795.447693 -199.421738;setang 30.530821 176.773560 0.001438
+gskSummonNecroGuardShield
+gskSummonNecroGuardShield
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 11/19 )
+prop at 1285 -865 -400 missing modelname
+prop at 1285 -865 -400 missing modelname
+setpos 1592.807251 -797.795227 -199.638474;setang 32.444824 -167.716522 0.001277
+setpos 1592.807251 -797.795227 -199.638474;setang 32.444824 -167.716522 0.001277
+gskSummonNecroGuardShield
+gskSummonNecroGuardShield
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 12/19 )
+prop at 1437 -961 -400 missing modelname
+prop at 1437 -961 -400 missing modelname
+setpos 2036.422485 -794.866028 -155.126724;setang 21.488817 -164.548172 0.002123
+setpos 2036.422485 -794.866028 -155.126724;setang 21.488817 -164.548172 0.002123
+gskSummonNecroGuardShield
+gskSummonNecroGuardShield
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 13/19 )
+prop at 1409 -668 -400 missing modelname
+prop at 1409 -668 -400 missing modelname
+setpos 2036.346924 -792.147034 -155.108978;setang 20.960817 168.787827 0.002160
+setpos 2036.346924 -792.147034 -155.108978;setang 20.960817 168.787827 0.002160
+gskSummonNecroGuardShield
+gskSummonNecroGuardShield
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 14/19 )
+prop at 1458 -778 -400 missing modelname
+prop at 1458 -778 -400 missing modelname
+setpos 2035.987915 -793.023071 -155.293732;setang 22.940828 178.555786 0.002020
+setpos 2035.987915 -793.023071 -155.293732;setang 22.940828 178.555786 0.002020
+gskSummonNecroGuardShield
+gskSummonNecroGuardShield
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 15/19 )
+prop at 1613 -821 -400 missing modelname
+prop at 1613 -821 -400 missing modelname
+setpos 2035.123291 -793.571533 -156.023636;setang 30.002850 -176.296494 0.001481
+setpos 2035.123291 -793.571533 -156.023636;setang 30.002850 -176.296494 0.001481
+gskSummonNecroGuardShield
+gskSummonNecroGuardShield
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 16/19 )
+prop at 1812 -694 -400 missing modelname
+prop at 1812 -694 -400 missing modelname
+setpos 2034.229126 -790.027771 -157.903824;setang 45.050858 156.576569 -0.000012
+setpos 2034.229126 -790.027771 -157.903824;setang 45.050858 156.576569 -0.000012
+gskSummonNecroGuardShield
+gskSummonNecroGuardShield
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 17/19 )
+prop at 2072 -682 -400 missing modelname
+prop at 2072 -682 -400 missing modelname
+setpos 2044.673096 -785.885498 -160.901688;setang 65.769844 75.201111 -0.001188
+setpos 2044.673096 -785.885498 -160.901688;setang 65.769844 75.201111 -0.001188
+gskSummonNecroGuardShield
+gskSummonNecroGuardShield
+gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 18/19 )
+prop at 2069 -910 -400 missing modelname
+prop at 2069 -910 -400 missing modelname
+setpos 2044.354126 -803.533936 -160.838913;setang 65.373871 -77.258965 -0.001183
+setpos 2044.354126 -803.533936 -160.838913;setang 65.373871 -77.258965 -0.001183
+gskSummonNecroGuardShield
+gskSummonNecroGuardShield
