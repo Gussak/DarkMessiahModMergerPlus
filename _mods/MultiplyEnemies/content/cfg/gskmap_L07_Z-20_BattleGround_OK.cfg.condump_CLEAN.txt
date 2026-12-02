@@ -7,45 +7,45 @@ gskSpawnTriggerAtID 93170
 gskSpawnPlayerInputsTargetName objectifs_joueur
 gskSpawnTriggerType OnBreak
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 0/43 )
-prop at 700 -64 -211 missing modelname
-prop at 700 -64 -211 missing modelname
-setpos 675.056335 5.308134 -166.898270;setang 30.882362 -70.589211 0.007420
-setpos 675.056335 5.308134 -166.898270;setang 30.882362 -70.589211 0.007420
+prop at 820 70 -432 missing modelname
+prop at 820 70 -432 missing modelname
+setpos 904.049683 211.265045 -222.146072;setang 51.881504 -120.790199 -0.000689
+setpos 904.049683 211.265045 -222.146072;setang 51.881504 -120.790199 -0.000689
 gskSummonDevSkillPointAdd
 gskSummonDevSkillPointAdd
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 1/43 )
-prop at 694 -81 -211 missing modelname
-prop at 694 -81 -211 missing modelname
-setpos 674.221375 5.601574 -166.433945;setang 26.592339 -77.255058 0.007759
-setpos 674.221375 5.601574 -166.433945;setang 26.592339 -77.255058 0.007759
+prop at 821 141 -432 missing modelname
+prop at 821 141 -432 missing modelname
+setpos 901.619019 212.536911 -223.793015;setang 62.703125 -138.542816 -0.001178
+setpos 901.619019 212.536911 -223.793015;setang 62.703125 -138.542816 -0.001178
 gskSummonDevSkillPointAdd
 gskSummonDevSkillPointAdd
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 2/43 )
-prop at 686 -63 -211 missing modelname
-prop at 686 -63 -211 missing modelname
-setpos 674.032837 4.840153 -167.094559;setang 32.598381 -80.291252 0.007272
-setpos 674.032837 4.840153 -167.094559;setang 32.598381 -80.291252 0.007272
+prop at 791 108 -432 missing modelname
+prop at 791 108 -432 missing modelname
+setpos 902.159119 212.607620 -222.448517;setang 53.926991 -136.497833 -0.000823
+setpos 902.159119 212.607620 -222.448517;setang 53.926991 -136.497833 -0.000823
 gskSummonDevSkillPointAdd
 gskSummonDevSkillPointAdd
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 3/43 )
-prop at 678 -83 -211 missing modelname
-prop at 678 -83 -211 missing modelname
-setpos 673.253418 5.464615 -166.433945;setang 26.592325 -86.693016 0.007759
-setpos 673.253418 5.464615 -166.433945;setang 26.592325 -86.693016 0.007759
+prop at 852 104 -432 missing modelname
+prop at 852 104 -432 missing modelname
+setpos 904.461670 210.498489 -223.422577;setang 60.327576 -115.971153 -0.001110
+setpos 904.461670 210.498489 -223.422577;setang 60.327576 -115.971153 -0.001110
 gskSummonDevSkillPointAdd
 gskSummonDevSkillPointAdd
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 4/43 )
-prop at 672 -67 -211 missing modelname
-prop at 672 -67 -211 missing modelname
-setpos 672.829041 4.857050 -166.980606;setang 31.608370 -90.719154 0.007360
-setpos 672.829041 4.857050 -166.980606;setang 31.608370 -90.719154 0.007360
+prop at 843 84 -432 missing modelname
+prop at 843 84 -432 missing modelname
+setpos 904.566772 210.691711 -222.765503;setang 56.038441 -115.905807 -0.000958
+setpos 904.566772 210.691711 -222.765503;setang 56.038441 -115.905807 -0.000958
 gskSummonDevSkillPointAdd
 gskSummonDevSkillPointAdd
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 5/43 )
-prop at 661 -86 -211 missing modelname
-prop at 661 -86 -211 missing modelname
-setpos 672.218811 5.585702 -166.359222;setang 25.866320 -96.790909 0.007816
-setpos 672.218811 5.585702 -166.359222;setang 25.866320 -96.790909 0.007816
+prop at 804 87 -432 missing modelname
+prop at 804 87 -432 missing modelname
+setpos 903.095581 211.848312 -222.282059;setang 52.805191 -128.380219 -0.000747
+setpos 903.095581 211.848312 -222.282059;setang 52.805191 -128.380219 -0.000747
 gskSummonDevSkillPointAdd
 gskSummonDevSkillPointAdd
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 6/43 )

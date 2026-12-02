@@ -7,182 +7,80 @@
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_20_BattleGround_OK_000"  //gskSummonDevSkillPointAdd
-			"origin"      "700 -64 -210"
-			"angles"      "30 110 0"
+			"origin"      "820 70 -431"
+			"angles"      "51 60 -0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			//TODO none of these work
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_20_BattleGround_OK_000,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_20_BattleGround_OK_000,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "820 70 -131"
 		}
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_20_BattleGround_OK_001"  //gskSummonDevSkillPointAdd
-			"origin"      "694 -81 -210"
-			"angles"      "26 103 0"
+			"origin"      "821 141 -431"
+			"angles"      "62 42 -0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			//TODO none of these work
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_20_BattleGround_OK_001,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_20_BattleGround_OK_001,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "821 141 -131"
 		}
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_20_BattleGround_OK_002"  //gskSummonDevSkillPointAdd
-			"origin"      "686 -63 -210"
-			"angles"      "32 100 0"
+			"origin"      "791 108 -431"
+			"angles"      "53 44 -0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			//TODO none of these work
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_20_BattleGround_OK_002,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_20_BattleGround_OK_002,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "791 108 -131"
 		}
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_20_BattleGround_OK_003"  //gskSummonDevSkillPointAdd
-			"origin"      "678 -83 -210"
-			"angles"      "26 94 0"
+			"origin"      "852 104 -431"
+			"angles"      "60 65 -0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			//TODO none of these work
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_20_BattleGround_OK_003,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_20_BattleGround_OK_003,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "852 104 -131"
 		}
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_20_BattleGround_OK_004"  //gskSummonDevSkillPointAdd
-			"origin"      "672 -67 -210"
-			"angles"      "31 90 0"
+			"origin"      "843 84 -431"
+			"angles"      "56 65 -0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			//TODO none of these work
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_20_BattleGround_OK_004,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_20_BattleGround_OK_004,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "843 84 -131"
 		}
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_20_BattleGround_OK_005"  //gskSummonDevSkillPointAdd
-			"origin"      "661 -86 -210"
-			"angles"      "25 84 0"
+			"origin"      "804 87 -431"
+			"angles"      "52 52 -0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			//TODO none of these work
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_20_BattleGround_OK_005,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_20_BattleGround_OK_005,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "804 87 -131"
 		}
 		"add:entity"
 		{

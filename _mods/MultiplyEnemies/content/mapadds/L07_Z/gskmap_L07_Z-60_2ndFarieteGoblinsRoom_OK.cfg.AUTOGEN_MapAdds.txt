@@ -11,27 +11,11 @@
 			"angles"      "34 -6 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_000,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_000,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "1710 -118 269"
 		}
 		"add:entity"
 		{
@@ -40,27 +24,11 @@
 			"angles"      "37 -15 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_001,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_001,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "1729 -98 269"
 		}
 		"add:entity"
 		{
@@ -69,27 +37,11 @@
 			"angles"      "42 -21 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_002,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_002,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "1754 -92 269"
 		}
 		"add:entity"
 		{
@@ -98,27 +50,11 @@
 			"angles"      "49 -14 -0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_003,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_003,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "1772 -111 269"
 		}
 		"add:entity"
 		{
@@ -127,27 +63,11 @@
 			"angles"      "47 3 -0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_004,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_004,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "1764 -137 269"
 		}
 		"add:entity"
 		{
@@ -156,27 +76,11 @@
 			"angles"      "40 2 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_005,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_60_2ndFarieteGoblinsRoom_OK_005,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "1737 -136 269"
 		}
 		"add:entity"
 		{

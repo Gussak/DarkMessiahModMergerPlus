@@ -108,15 +108,15 @@ prop at 1016 7 -32 missing modelname
 prop at 1016 7 -32 missing modelname
 setpos 878.665955 -82.161789 229.926834;setang 58.051594 32.946117 -0.005285
 setpos 878.665955 -82.161789 229.926834;setang 58.051594 32.946117 -0.005285
-gskSummonNecroGuard
-gskSummonNecroGuard
+gskSummonNecroGuardShield
+gskSummonNecroGuardShield
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 15/17 )
 prop at 885 -257 -32 missing modelname
 prop at 885 -257 -32 missing modelname
 setpos 872.030029 -95.685913 229.896500;setang 58.249569 -85.259827 -0.005287
 setpos 872.030029 -95.685913 229.896500;setang 58.249569 -85.259827 -0.005287
-gskSummonNecroGuard
-gskSummonNecroGuard
+gskSummonNecroGuardShield
+gskSummonNecroGuardShield
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 16/17 )
 prop at 1016 -256 97 missing modelname
 prop at 1016 -256 97 missing modelname

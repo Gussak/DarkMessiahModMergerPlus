@@ -374,7 +374,9 @@
 			"classname"   "npc_wizard"
 			"model" "models/NPC/Wizard/Npc_Wizard.mdl"
 			"additionalequipment" "weapon_mm_staff_wood"
-			"spawnflags"  "783"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
+			"spawnflags"  "4879"
 		}
 		"add:entity"
 		{
@@ -550,7 +552,9 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
-			"spawnflags"  "783"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
+			"spawnflags"  "527"
 		}
 		"add:entity"
 		{
@@ -561,7 +565,9 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
-			"spawnflags"  "783"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
+			"spawnflags"  "527"
 		}
 		"add:entity"
 		{
@@ -572,7 +578,9 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_female"
 			"model" "models/NPC/villager_female/Npc_Villager_Female.mdl"
-			"spawnflags"  "783"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
+			"spawnflags"  "527"
 		}
 		"add:entity"
 		{
@@ -583,7 +591,9 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
-			"spawnflags"  "783"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
+			"spawnflags"  "527"
 		}
 		"add:entity"
 		{
@@ -594,7 +604,9 @@
 			"radiusforrandomattitude" "500"
 			"classname"   "npc_villager_male"
 			"model" "models/NPC/villager_male/Npc_Villager_Male.mdl"
-			"spawnflags"  "783"
+			"UseSpeak" "1"
+			"squadname" "humain" //seems to be player squad to control them 
+			"spawnflags"  "527"
 		}
 
 		"modify:entity"

@@ -11,27 +11,11 @@
 			"angles"      "33 -1 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_000,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_000,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "2048 -800 -99"
 		}
 		"add:entity"
 		{
@@ -40,27 +24,11 @@
 			"angles"      "34 -9 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_001,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_001,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "2057 -777 -99"
 		}
 		"add:entity"
 		{
@@ -69,27 +37,11 @@
 			"angles"      "40 -15 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_002,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_002,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "2088 -768 -99"
 		}
 		"add:entity"
 		{
@@ -98,27 +50,11 @@
 			"angles"      "45 -10 -0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_003,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_003,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "2108 -783 -99"
 		}
 		"add:entity"
 		{
@@ -127,27 +63,11 @@
 			"angles"      "46 2 -0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_004,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_004,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "2109 -805 -99"
 		}
 		"add:entity"
 		{
@@ -156,27 +76,11 @@
 			"angles"      "37 7 0"
 			"physdamagescale" "1.0"
 			"radiusforrandomattitude" "500"
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_005,SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "gskSpawn_80_SwimTrap_OK_005,SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
-			"spawnflags"  "519"
+			"spawnflags"  "516"
+			"origin"      "2072 -819 -99"
 		}
 		"add:entity"
 		{
@@ -339,7 +243,7 @@
 			"model" "models/npc/Necroguard/npc_necroguard.mdl"
 			"additionalequipment"	"weapon_arx_short_sword"
 			"additionalshield" "weapon_mm_shield_necroguard"
-			"spawnflags"  "783"
+			"spawnflags"  "527"
 		}
 		"add:entity"
 		{
@@ -352,7 +256,7 @@
 			"model" "models/npc/Necroguard/npc_necroguard.mdl"
 			"additionalequipment"	"weapon_arx_short_sword"
 			"additionalshield" "weapon_mm_shield_necroguard"
-			"spawnflags"  "783"
+			"spawnflags"  "527"
 		}
 		"add:entity"
 		{
@@ -365,7 +269,7 @@
 			"model" "models/npc/Necroguard/npc_necroguard.mdl"
 			"additionalequipment"	"weapon_arx_short_sword"
 			"additionalshield" "weapon_mm_shield_necroguard"
-			"spawnflags"  "783"
+			"spawnflags"  "527"
 		}
 		"add:entity"
 		{
@@ -378,7 +282,7 @@
 			"model" "models/npc/Necroguard/npc_necroguard.mdl"
 			"additionalequipment"	"weapon_arx_short_sword"
 			"additionalshield" "weapon_mm_shield_necroguard"
-			"spawnflags"  "783"
+			"spawnflags"  "527"
 		}
 		"add:entity"
 		{
@@ -391,7 +295,7 @@
 			"model" "models/npc/Necroguard/npc_necroguard.mdl"
 			"additionalequipment"	"weapon_arx_short_sword"
 			"additionalshield" "weapon_mm_shield_necroguard"
-			"spawnflags"  "783"
+			"spawnflags"  "527"
 		}
 		"add:entity"
 		{
@@ -404,7 +308,7 @@
 			"model" "models/npc/Necroguard/npc_necroguard.mdl"
 			"additionalequipment"	"weapon_arx_short_sword"
 			"additionalshield" "weapon_mm_shield_necroguard"
-			"spawnflags"  "783"
+			"spawnflags"  "527"
 		}
 		"add:entity"
 		{
@@ -417,7 +321,7 @@
 			"model" "models/npc/Necroguard/npc_necroguard.mdl"
 			"additionalequipment"	"weapon_arx_short_sword"
 			"additionalshield" "weapon_mm_shield_necroguard"
-			"spawnflags"  "783"
+			"spawnflags"  "527"
 		}
 		"add:entity"
 		{
@@ -430,7 +334,7 @@
 			"model" "models/npc/Necroguard/npc_necroguard.mdl"
 			"additionalequipment"	"weapon_arx_short_sword"
 			"additionalshield" "weapon_mm_shield_necroguard"
-			"spawnflags"  "783"
+			"spawnflags"  "527"
 		}
 		"add:entity"
 		{
@@ -443,7 +347,7 @@
 			"model" "models/npc/Necroguard/npc_necroguard.mdl"
 			"additionalequipment"	"weapon_arx_short_sword"
 			"additionalshield" "weapon_mm_shield_necroguard"
-			"spawnflags"  "783"
+			"spawnflags"  "527"
 		}
 
 		"modify:entity"
