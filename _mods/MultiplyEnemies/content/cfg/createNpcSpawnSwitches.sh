@@ -7,6 +7,8 @@ while [[ ! -f "./allMergerScriptsGenericConfig.sh" ]];do cd ..;done; source "./a
 
 : ${strSpawnerMode:=Summoning} #help "MoreFoes" or "Summoning"
 
+bWarnMissingSupport=false
+
 strFlDBsummoningsCache="summonings.cache.sh.tmp"
 strFlDBsummoningsCacheKey="${strFlDBsummoningsCache}.key.txt"
 strCacheKeyNew="$(cd "$strGameInstallMainFolder";ls -lR |egrep ".*[.]cfg$" |egrep -v "gskTeleMarkers[.]cfg|[.]sh[.]cfg|[.]SUCCESS[.]cfg" 2>/dev/null)" #could be just the blood summoner cfg file tho, just in case someone adds new stuff in other cfg files
@@ -965,7 +967,8 @@ function FUNCmapadds() {
 			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding)"'"' >>"$lstrFlAddTmp"
 			;;
-		mm_npc_create_Leanna|"gskSummonDevLeanna") #mainly for challenge maps where you save her in the end, not meant for normal gameplay. TODO: I cant find a way to let her attack/defend self, so upped HP to 10000
+		mm_npc_create_Leanna|"gskSummonDevLeanna") #mainly for challenge maps where you save her in the end, not meant for normal gameplay. 
+			#TODO: I cant find a way to let her attack/defend self, so upped HP to 10000
 			bIsNpc=true
 			echo '
 			"classname" "npc_Leanna"
@@ -975,6 +978,16 @@ function FUNCmapadds() {
 			"UseSpeak" "1"
 			"squadname" "humain" //seems to be player squad to control them 
 			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding FS_LongRangeView FS_NoIgnitable FS_AvoidPlayerPath)"'"' >>"$lstrFlAddTmp"
+			;;
+		mm_npc_create_cyclope|"gskSummonDevCyclope") #mainly for challenge maps where you save her in the end, not meant for normal gameplay.
+			# cyclope and cyclope_undead are visually identical, but undead has more HP, so I will just use the undead version
+			bIsNpc=true
+			echo '
+			//"classname" "npc_cyclope"
+			//"model" "models/NPC/cyclope/npc_cyclope.mdl"
+			"classname" "npc_cyclope_undead"
+			"model" "models/NPC/cyclope_undead/npc_cyclope_undead.mdl"
+			"spawnflags"  "'"$(FUNCspawnFlags NPC FS_FallSliding)"'"' >>"$lstrFlAddTmp"
 			;;
 		mm_npc_create_necro_guard_bow|"gskSummonNecroGuardBow")
 			bIsNpc=true
@@ -1467,6 +1480,7 @@ function FUNCmapadds() {
 			lbCommentOut=true
 			echo '
 			"targetname"   "'"${lstrTargetName}"'_TODO_FixMissingSupportFor_'"${lstrSummonCmd}"'"' >>"$lstrFlAddTmp"
+			bWarnMissingSupport=true
 			;;
 	esac
 	
@@ -1981,6 +1995,10 @@ if $bCreateSpawnsForCurrentMap;then
 	cat "$strFlCondumpCleanNew" |sed -r -e 's@([^ \t]*)\s*$@\1@g' >"$strFlCondumpClean" #after all went well, also trim trailing spaces
 	touch -r "$strFlCondumpCleanNew" "$strFlCondumpClean"
 	ls -l "$strMapCfgFile"
+	
+	if $bWarnMissingSupport;then
+		FUNCsay "warning: Some summoning support is missing."
+	fi
 fi
 
 if $bCreateSummonList;then # create spawner aliases

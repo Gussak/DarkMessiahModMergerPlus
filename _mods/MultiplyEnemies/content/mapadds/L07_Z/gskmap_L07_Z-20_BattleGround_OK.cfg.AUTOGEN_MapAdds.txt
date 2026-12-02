@@ -4,15 +4,19 @@
 	"PreInitialize"
 	{	
 
-//		"add:entity"
-//		{
-//			"targetname"  "gskSpawn_20_BattleGround_OK_000"  //gskSummonDevCyclope
-//			"origin"      "1167 671 -451"
-//			"angles"      "46 -6 -0"
-//			"physdamagescale" "1.0"
-//			"radiusforrandomattitude" "500"
-//			"targetname"   "gskSpawn_20_BattleGround_OK_000_TODO_FixMissingSupportFor_gskSummonDevCyclope"
-//		}
+		"add:entity"
+		{
+			"targetname"  "gskSpawn_20_BattleGround_OK_000"  //gskSummonDevCyclope
+			"origin"      "1167 671 -451"
+			"angles"      "46 -6 -0"
+			"physdamagescale" "1.0"
+			"radiusforrandomattitude" "500"
+			//"classname" "npc_cyclope"
+			//"model" "models/NPC/cyclope/npc_cyclope.mdl"
+			"classname" "npc_cyclope_undead"
+			"model" "models/NPC/cyclope_undead/npc_cyclope_undead.mdl"
+			"spawnflags"  "527"
+		}
 		"add:entity"
 		{
 			"targetname"  "gskSpawn_20_BattleGround_OK_001"  //gskSummonGoblin
@@ -514,37 +518,37 @@
 			{
 		
 
-				"Template01" "gskSpawn_20_BattleGround_OK_001"
+				"Template01" "gskSpawn_20_BattleGround_OK_000"
 
-				"Template02" "gskSpawn_20_BattleGround_OK_002"
+				"Template02" "gskSpawn_20_BattleGround_OK_001"
 
-				"Template03" "gskSpawn_20_BattleGround_OK_003"
+				"Template03" "gskSpawn_20_BattleGround_OK_002"
 
-				"Template04" "gskSpawn_20_BattleGround_OK_004"
+				"Template04" "gskSpawn_20_BattleGround_OK_003"
 
-				"Template05" "gskSpawn_20_BattleGround_OK_005"
+				"Template05" "gskSpawn_20_BattleGround_OK_004"
 
-				"Template06" "gskSpawn_20_BattleGround_OK_006"
+				"Template06" "gskSpawn_20_BattleGround_OK_005"
 
-				"Template07" "gskSpawn_20_BattleGround_OK_007"
+				"Template07" "gskSpawn_20_BattleGround_OK_006"
 
-				"Template08" "gskSpawn_20_BattleGround_OK_008"
+				"Template08" "gskSpawn_20_BattleGround_OK_007"
 
-				"Template09" "gskSpawn_20_BattleGround_OK_009"
+				"Template09" "gskSpawn_20_BattleGround_OK_008"
 
-				"Template10" "gskSpawn_20_BattleGround_OK_010"
+				"Template10" "gskSpawn_20_BattleGround_OK_009"
 
-				"Template11" "gskSpawn_20_BattleGround_OK_011"
+				"Template11" "gskSpawn_20_BattleGround_OK_010"
 
-				"Template12" "gskSpawn_20_BattleGround_OK_012"
+				"Template12" "gskSpawn_20_BattleGround_OK_011"
 
-				"Template13" "gskSpawn_20_BattleGround_OK_013"
+				"Template13" "gskSpawn_20_BattleGround_OK_012"
 
-				"Template14" "gskSpawn_20_BattleGround_OK_014"
+				"Template14" "gskSpawn_20_BattleGround_OK_013"
 
-				"Template15" "gskSpawn_20_BattleGround_OK_015"
+				"Template15" "gskSpawn_20_BattleGround_OK_014"
 
-				"Template16" "gskSpawn_20_BattleGround_OK_016"
+				"Template16" "gskSpawn_20_BattleGround_OK_015"
 
 			}
 		}
@@ -581,37 +585,37 @@
 			{
 		
 
-				"Template01" "gskSpawn_20_BattleGround_OK_017"
+				"Template01" "gskSpawn_20_BattleGround_OK_016"
 
-				"Template02" "gskSpawn_20_BattleGround_OK_018"
+				"Template02" "gskSpawn_20_BattleGround_OK_017"
 
-				"Template03" "gskSpawn_20_BattleGround_OK_019"
+				"Template03" "gskSpawn_20_BattleGround_OK_018"
 
-				"Template04" "gskSpawn_20_BattleGround_OK_020"
+				"Template04" "gskSpawn_20_BattleGround_OK_019"
 
-				"Template05" "gskSpawn_20_BattleGround_OK_021"
+				"Template05" "gskSpawn_20_BattleGround_OK_020"
 
-				"Template06" "gskSpawn_20_BattleGround_OK_022"
+				"Template06" "gskSpawn_20_BattleGround_OK_021"
 
-				"Template07" "gskSpawn_20_BattleGround_OK_023"
+				"Template07" "gskSpawn_20_BattleGround_OK_022"
 
-				"Template08" "gskSpawn_20_BattleGround_OK_024"
+				"Template08" "gskSpawn_20_BattleGround_OK_023"
 
-				"Template09" "gskSpawn_20_BattleGround_OK_025"
+				"Template09" "gskSpawn_20_BattleGround_OK_024"
 
-				"Template10" "gskSpawn_20_BattleGround_OK_026"
+				"Template10" "gskSpawn_20_BattleGround_OK_025"
 
-				"Template11" "gskSpawn_20_BattleGround_OK_027"
+				"Template11" "gskSpawn_20_BattleGround_OK_026"
 
-				"Template12" "gskSpawn_20_BattleGround_OK_028"
+				"Template12" "gskSpawn_20_BattleGround_OK_027"
 
-				"Template13" "gskSpawn_20_BattleGround_OK_029"
+				"Template13" "gskSpawn_20_BattleGround_OK_028"
 
-				"Template14" "gskSpawn_20_BattleGround_OK_030"
+				"Template14" "gskSpawn_20_BattleGround_OK_029"
 
-				"Template15" "gskSpawn_20_BattleGround_OK_031"
+				"Template15" "gskSpawn_20_BattleGround_OK_030"
 
-				"Template16" "gskSpawn_20_BattleGround_OK_032"
+				"Template16" "gskSpawn_20_BattleGround_OK_031"
 
 			}
 		}
@@ -648,13 +652,15 @@
 			{
 		
 
-				"Template01" "gskSpawn_20_BattleGround_OK_033"
+				"Template01" "gskSpawn_20_BattleGround_OK_032"
 
-				"Template02" "gskSpawn_20_BattleGround_OK_034"
+				"Template02" "gskSpawn_20_BattleGround_OK_033"
 
-				"Template03" "gskSpawn_20_BattleGround_OK_035"
+				"Template03" "gskSpawn_20_BattleGround_OK_034"
 
-				"Template04" "gskSpawn_20_BattleGround_OK_036"
+				"Template04" "gskSpawn_20_BattleGround_OK_035"
+
+				"Template05" "gskSpawn_20_BattleGround_OK_036"
 
 			}
 		}
