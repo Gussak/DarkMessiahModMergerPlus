@@ -3,6 +3,7 @@ map     :  l07_z at: 60 x, -285 y, -276 z
 gskMapMessage For Restoration Mod: The Temple
 gskMapMessage at 00_LUMP_ENTITIES.bin: 'model' '*184','targetname' 'lever.fin.button','origin' '430.06 -887 -338.39','classname' 'func_button','id' '290063','OnPressed' 'lever.fin.button,Lock,,0,-1'
 gskSpawnTriggerAtID 290063
+gskSpawnPlayerInputsTargetName objectifs_joueur
 gskSpawnTriggerType OnPressed
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 0/25 )
 prop at 446 -800 -400 missing modelname

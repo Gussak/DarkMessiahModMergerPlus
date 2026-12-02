@@ -3,6 +3,7 @@ map     :  l07_z at: 60 x, -285 y, -276 z
 gskMapMessage For Restoration Mod: The Temple
 gskMapMessage at 00_LUMP_ENTITIES.bin: 'model' '*209','targetname' 'trigger_plafond_tombant_01','origin' '2177 -796 -225','classname' 'trigger_multiple','id' '642110','OnStartTouch' 'plafond_tombant_door,Close,,0,-1',
 gskSpawnTriggerAtID 642110
+gskSpawnPlayerInputsTargetName objectifs_joueur
 gskSpawnTriggerType OnStartTouch
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 0/25 )
 prop at 2048 -800 -400 missing modelname

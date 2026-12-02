@@ -3,6 +3,7 @@ map     :  l07_z at: 60 x, -285 y, -276 z
 gskMapMessage For Restoration Mod: The Temple
 gskMapMessage at 00_LUMP_ENTITIES.bin: 'origin' '1096 2191 -298','targetname' 'tresor_01','classname' 'prop_physics_override','id' '111449','OnAddedToInventory' 'button_collier_01,Press,,0.5,-1'
 gskSpawnTriggerAtID 111449
+gskSpawnPlayerInputsTargetName objectifs_joueur
 gskSpawnTriggerType OnAddedToInventory
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 0/23 )
 prop at 1097 1848 -424 missing modelname

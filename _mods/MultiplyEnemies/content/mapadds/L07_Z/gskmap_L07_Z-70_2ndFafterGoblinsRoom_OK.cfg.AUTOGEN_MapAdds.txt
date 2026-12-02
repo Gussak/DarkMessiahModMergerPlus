@@ -30,7 +30,7 @@
 			"OnTrue"          "!Self,SetHealth,0,6,1,1"
 			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
 			
-			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
 			"spawnflags"  "519"
 		}
 		"add:entity"
@@ -59,7 +59,7 @@
 			"OnTrue"          "!Self,SetHealth,0,6,1,1"
 			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
 			
-			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
 			"spawnflags"  "519"
 		}
 		"add:entity"
@@ -88,7 +88,7 @@
 			"OnTrue"          "!Self,SetHealth,0,6,1,1"
 			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
 			
-			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
 			"spawnflags"  "519"
 		}
 		"add:entity"
@@ -117,7 +117,7 @@
 			"OnTrue"          "!Self,SetHealth,0,6,1,1"
 			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
 			
-			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
 			"spawnflags"  "519"
 		}
 		"add:entity"
@@ -146,7 +146,7 @@
 			"OnTrue"          "!Self,SetHealth,0,6,1,1"
 			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
 			
-			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
 			"spawnflags"  "519"
 		}
 		"add:entity"
@@ -175,7 +175,7 @@
 			"OnTrue"          "!Self,SetHealth,0,6,1,1"
 			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
 			
-			"OnDeath" ",GiveSkillPoints,1,0,-1"
+			"OnDeath" "objectifs_joueur,GiveSkillPoints,1,0,-1"
 			"spawnflags"  "519"
 		}
 		"add:entity"
