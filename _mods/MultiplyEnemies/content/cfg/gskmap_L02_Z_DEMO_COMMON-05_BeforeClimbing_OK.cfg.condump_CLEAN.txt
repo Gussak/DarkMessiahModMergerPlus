@@ -1,5 +1,6 @@
 map     :  l02_z_demo_Common at: 8706 x, 1229 y, -1458 z
 map     :  l02_z_demo_Common at: 8706 x, 1229 y, -1458 z
+gskMapMessage For Restoration Mod: Prologue
 gskMapMessage the stool is to have a source of fire to lit arrows to help kill enemies above
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 0/32 )
 prop at 9339 -235 -1202 missing modelname

@@ -1,5 +1,6 @@
 map     :  l07_z at: 60 x, -285 y, -276 z
 map     :  l07_z at: 60 x, -285 y, -276 z
+gskMapMessage For Restoration Mod: The Temple
 gskMapMessage Save Leanna Challenge
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 0/28 )
 prop at 40 -369 -400 missing modelname
