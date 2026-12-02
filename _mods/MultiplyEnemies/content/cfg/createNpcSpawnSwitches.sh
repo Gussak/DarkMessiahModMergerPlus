@@ -1247,33 +1247,17 @@ function FUNCmapadds() {
 			"spawnflags"  "'"$(FUNCspawnFlags NPC)"'"' >>"$lstrFlAddTmp"
 			;;
 		"gskSummonDevSkillPointAdd")
-			#TODO unable to make it self kill after a short time...
+			#unable to make it self kill after a short time with ex.: "OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
 			if [[ -z "$strSpawnPlayerInputsTargetName" ]];then
 				bWarnPlayerInputsNmNotSet=true
 			fi
 			bIsNpc=true
+			lnYDisplacement=300 #so they fall and die
 			echo '
-			"classname" "npc_crow"
-			"model" "models/npc/crow/npc_crow.mdl"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrigger"       "!Self,SetHealth,0,18,-1,1,killSelfAfterGivingSkillPoints"
-			"OnSpawnNPC"      "'"${lstrTargetName}"',SetHealth,0,15,-1,1,killSelfAfterGivingSkillPoints" //FAILS
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,-1,1,killSelfAfterGivingSkillPoints"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,-1,1,killSelfAfterGivingSkillPoints"
-			"OnTrue"          "!Self,SetHealth,0,6,-1,1,killSelfAfterGivingSkillPoints"
-			"OnAwakened"      "!Self,SetHealth,0,3,-1,1,killSelfAfterGivingSkillPoints"
-			
-			"OnUser1"         "!Self,SetHealth,0,21,1,1"
-			"OnTrigger"       "!Self,SetHealth,0,18,1,1"
-			"OnSpawnNPC"      "'"${lstrTargetName}"',SetHealth,0,15,1,1"
-			"OnSpawnNPC"      "!Self,SetHealth,0,12,1,1"
-			"OnEntitySpawned" "!Self,SetHealth,0,9,1,1"
-			"OnTrue"          "!Self,SetHealth,0,6,1,1"
-			"OnAwakened"      "!Self,SetHealth,0,3,1,1"
-			
+			"classname" "npc_spider_mini"
+			"model" "models/NPC/spider_mini/Npc_spider_mini.mdl"
 			"OnDeath" "'"${strSpawnPlayerInputsTargetName}"',GiveSkillPoints,1,0,-1"
-			"spawnflags"  "'"$(FUNCspawnFlags NPC)"'"' >>"$lstrFlAddTmp"
+			"spawnflags"  "'"$(FUNCspawnFlags NPC --nodefaults FS_FALL)"'"' >>"$lstrFlAddTmp"
 			;;
 		"gskSummonSeagull")
 			bIsNpc=true
@@ -2026,9 +2010,11 @@ if $bCreateSpawnsForCurrentMap;then
 	
 	if $bWarnMissingSupport;then
 		FUNCsay "warning: Some summoning support is missing."
+		FUNCwait60s
 	fi
 	if $bWarnPlayerInputsNmNotSet;then
 		FUNCsay "warning: required player inputs target name not set"
+		FUNCwait60s
 	fi
 fi
 
