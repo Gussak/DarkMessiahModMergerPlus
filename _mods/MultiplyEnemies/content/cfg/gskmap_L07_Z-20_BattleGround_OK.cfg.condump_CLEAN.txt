@@ -167,41 +167,50 @@ setpos 1172.040649 669.718872 98.043098;setang 59.633194 148.037369 -0.001026
 setpos 1172.040649 669.718872 98.043098;setang 59.633194 148.037369 -0.001026
 gskSummonGoblin
 gskSummonGoblin
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 23/43 )
-prop at 1684 910 -64 missing modelname
-prop at 1684 910 -64 missing modelname
-setpos 1658.721191 787.980896 95.531197;setang 51.979107 78.426323 -0.004915
-setpos 1658.721191 787.980896 95.531197;setang 51.979107 78.426323 -0.004915
-gskSummonPotionLife
-gskSummonPotionLife
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 24/43 )
-prop at 1710 931 -64 missing modelname
-prop at 1710 931 -64 missing modelname
-setpos 1659.669800 787.297791 96.316261;setang 46.502632 70.769608 -0.004395
-setpos 1659.669800 787.297791 96.316261;setang 46.502632 70.769608 -0.004395
-gskSummonPotionLife
-gskSummonPotionLife
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 25/43 )
-prop at 1712 886 -64 missing modelname
-prop at 1712 886 -64 missing modelname
-setpos 1660.996704 787.382263 95.070526;setang 55.080276 62.586731 -0.005129
-setpos 1660.996704 787.382263 95.070526;setang 55.080276 62.586731 -0.005129
-gskSummonPotionLife
-gskSummonPotionLife
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 26/43 )
-prop at 1657 880 -64 missing modelname
-prop at 1657 880 -64 missing modelname
-setpos 1657.037109 788.607544 94.325462;setang 59.963242 89.977303 -0.005336
-setpos 1657.037109 788.607544 94.325462;setang 59.963242 89.977303 -0.005336
-gskSummonPotionLife
-gskSummonPotionLife
-gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 27/43 )
-prop at 1656 933 -64 missing modelname
-prop at 1656 933 -64 missing modelname
-setpos 1656.971802 787.844055 96.140038;setang 47.756340 90.437759 -0.004539
-setpos 1656.971802 787.844055 96.140038;setang 47.756340 90.437759 -0.004539
-gskSummonPotionLife
-gskSummonPotionLife
+
+
+gskSpawnHint_gskSpawnHint_gskSpawnHint 
+prop at 1687 918 -64 missing modelname
+prop at 1687 918 -64 missing modelname
+setpos 1640.206421 829.622192 34.663158;setang 44.688702 61.927498 0.000042
+setpos 1640.206421 829.622192 34.663158;setang 44.688702 61.927498 0.000042
+gskSummonPotionLife 
+gskSummonPotionLife 
+Set the name of item_potion_life to gskSpawnNameOk
+gskSpawnHint_gskSpawnHint_gskSpawnHint 
+prop at 1690 909 -64 missing modelname
+prop at 1690 909 -64 missing modelname
+setpos 1640.731445 829.491089 34.416687;setang 46.470264 58.165649 -0.000173
+setpos 1640.731445 829.491089 34.416687;setang 46.470264 58.165649 -0.000173
+gskSummonPotionLife 
+gskSummonPotionLife 
+Set the name of item_potion_life to gskSpawnNameOk
+gskSpawnHint_gskSpawnHint_gskSpawnHint 
+prop at 1674 915 -64 missing modelname
+prop at 1674 915 -64 missing modelname
+setpos 1639.522461 830.146545 34.351990;setang 46.932144 67.999718 -0.000221
+setpos 1639.522461 830.146545 34.351990;setang 46.932144 67.999718 -0.000221
+gskSummonPotionLife 
+gskSummonPotionLife 
+Set the name of func_brush to gskSpawnNameOk
+gskSpawnHint_gskSpawnHint_gskSpawnHint 
+prop at 1682 907 -64 missing modelname
+prop at 1682 907 -64 missing modelname
+setpos 1640.388794 829.864441 34.146915;setang 48.383724 61.597878 -0.000377
+setpos 1640.388794 829.864441 34.146915;setang 48.383724 61.597878 -0.000377
+gskSummonPotionLife 
+gskSummonPotionLife 
+Set the name of item_potion_life to gskSpawnNameOk
+gskSpawnHint_gskSpawnHint_gskSpawnHint 
+prop at 1685 902 -64 missing modelname
+prop at 1685 902 -64 missing modelname
+setpos 1640.826538 829.680176 34.033833;setang 49.175480 58.297958 -0.000456
+setpos 1640.826538 829.680176 34.033833;setang 49.175480 58.297958 -0.000456
+gskSummonPotionLife 
+gskSummonPotionLife 
+Set the name of item_potion_life to gskSpawnNameOk
+
+
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 28/43 )
 prop at 1330 904 -64 missing modelname
 prop at 1330 904 -64 missing modelname

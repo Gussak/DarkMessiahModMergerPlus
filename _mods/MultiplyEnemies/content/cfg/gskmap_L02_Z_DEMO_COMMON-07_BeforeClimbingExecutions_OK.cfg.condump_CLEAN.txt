@@ -2,9 +2,9 @@ map     :  l02_z_demo_Common at: 8706 x, 1229 y, -1458 z
 map     :  l02_z_demo_Common at: 8706 x, 1229 y, -1458 z
 gskMapMessage the villagers being killed by necromancers, FS_SLEEP will NOT help on trying to avoid villagers go moving around it just prevents necromancers attacking them too...
 gskMapMessage ISSUE: the game may freeze on the beggining, I think it depends on what spells necromancers choose to use, just restart as I dont know how to prevent that, sorry...
-gskSpawnNpcFlags +gskSummonVillagerFem FS_DumbAI FS_WaitScript
-gskSpawnNpcFlags +gskSummonVillager    FS_DumbAI FS_WaitScript
 gskSpawnNpcFlags gskSummonNecromancer  FS_AIalwaysActive
+gskSpawnNpcFlags +gskSummonVillager    FS_DumbAI FS_WaitScript
+gskSpawnNpcFlags +gskSummonVillagerFem FS_DumbAI FS_WaitScript
 gskSpawnHint_gskSpawnHint_gskSpawnHint  // ( 0/19 )
 prop at 7758 -692 -124 missing modelname
 prop at 7758 -692 -124 missing modelname
