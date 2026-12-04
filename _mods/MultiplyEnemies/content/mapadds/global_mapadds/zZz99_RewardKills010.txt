@@ -211,6 +211,390 @@
 			"PostSpawnDirectionVariance" "0"
 		}
 
+		// ==================== SCROLL: TELEKINESIS ====================
+		"add:entity"
+		{
+			"classname" "item_loot_scroll_telekynesis"
+			"targetname" "template_scroll_telekynesis"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_scroll_telekynesis"
+			"Template01" "template_scroll_telekynesis"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_scroll_telekynesis"
+			"EntityTemplate" "pt_scroll_telekynesis"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== SCROLL: FIRE TRAP ====================
+		"add:entity"
+		{
+			"classname" "item_loot_scroll_firetrap"
+			"targetname" "template_scroll_firetrap"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_scroll_firetrap"
+			"Template01" "template_scroll_firetrap"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_scroll_firetrap"
+			"EntityTemplate" "pt_scroll_firetrap"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== SCROLL: FREEZE ====================
+		"add:entity"
+		{
+			"classname" "item_loot_scroll_freeze"
+			"targetname" "template_scroll_freeze"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_scroll_freeze"
+			"Template01" "template_scroll_freeze"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_scroll_freeze"
+			"EntityTemplate" "pt_scroll_freeze"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== SCROLL: CHARM ====================
+		"add:entity"
+		{
+			"classname" "item_loot_scroll_charm"
+			"targetname" "template_scroll_charm"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_scroll_charm"
+			"Template01" "template_scroll_charm"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_scroll_charm"
+			"EntityTemplate" "pt_scroll_charm"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== SCROLL: FIREBALL ====================
+		"add:entity"
+		{
+			"classname" "item_loot_scroll_fireball"
+			"targetname" "template_scroll_fireball"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_scroll_fireball"
+			"Template01" "template_scroll_fireball"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_scroll_fireball"
+			"EntityTemplate" "pt_scroll_fireball"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== SCROLL: LIGHTNING BOLT ====================
+		"add:entity"
+		{
+			"classname" "item_loot_scroll_lightning"
+			"targetname" "template_scroll_lightning"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_scroll_lightning"
+			"Template01" "template_scroll_lightning"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_scroll_lightning"
+			"EntityTemplate" "pt_scroll_lightning"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== SCROLL: WEAKENING ====================
+		"add:entity"
+		{
+			"classname" "item_loot_scroll_shrink"
+			"targetname" "template_scroll_shrink"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_scroll_shrink"
+			"Template01" "template_scroll_shrink"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_scroll_shrink"
+			"EntityTemplate" "pt_scroll_shrink"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== SCROLL: FLAME ARROW ====================
+		"add:entity"
+		{
+			"classname" "item_loot_scroll_flame_arrow"
+			"targetname" "template_scroll_flame_arrow"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_scroll_flame_arrow"
+			"Template01" "template_scroll_flame_arrow"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_scroll_flame_arrow"
+			"EntityTemplate" "pt_scroll_flame_arrow"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== SCROLL: HEAL ====================
+		"add:entity"
+		{
+			"classname" "item_loot_scroll_heal"
+			"targetname" "template_scroll_heal"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_scroll_heal"
+			"Template01" "template_scroll_heal"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_scroll_heal"
+			"EntityTemplate" "pt_scroll_heal"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== SCROLL: DARK VISION ====================
+		"add:entity"
+		{
+			"classname" "item_loot_scroll_dark_vision"
+			"targetname" "template_scroll_dark_vision"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_scroll_dark_vision"
+			"Template01" "template_scroll_dark_vision"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_scroll_dark_vision"
+			"EntityTemplate" "pt_scroll_dark_vision"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== SCROLL: SANCTUARY ====================
+		"add:entity"
+		{
+			"classname" "item_loot_scroll_magic_reflection"
+			"targetname" "template_scroll_magic_reflection"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_scroll_magic_reflection"
+			"Template01" "template_scroll_magic_reflection"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_scroll_magic_reflection"
+			"EntityTemplate" "pt_scroll_magic_reflection"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== SCROLL: INFERNO ====================
+		"add:entity"
+		{
+			"classname" "item_loot_scroll_inferno"
+			"targetname" "template_scroll_inferno"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_scroll_inferno"
+			"Template01" "template_scroll_inferno"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_scroll_inferno"
+			"EntityTemplate" "pt_scroll_inferno"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
 		// ==================== LOGIC AUTO ====================
 		"add:entity"
 		{
@@ -235,6 +619,42 @@
 			
 			"OnMapSpawn" "maker_potion_stone,SetParent,!player,0.1,-1,1,attach maker to player"
 			"OnMapSpawn" "maker_potion_stone,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_scroll_telekynesis,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_scroll_telekynesis,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_scroll_firetrap,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_scroll_firetrap,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_scroll_freeze,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_scroll_freeze,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_scroll_charm,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_scroll_charm,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_scroll_fireball,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_scroll_fireball,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_scroll_lightning,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_scroll_lightning,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_scroll_shrink,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_scroll_shrink,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_scroll_flame_arrow,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_scroll_flame_arrow,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_scroll_heal,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_scroll_heal,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_scroll_dark_vision,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_scroll_dark_vision,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_scroll_magic_reflection,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_scroll_magic_reflection,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_scroll_inferno,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_scroll_inferno,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
 		}
 
 		// ==================== LOOT TABLE ====================
