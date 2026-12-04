@@ -2,11 +2,12 @@
 {
 	"PreInitialize"
 	{
+		// ==================== BREAD ====================
 		"add:entity"
 		{
 			"classname" "item_food_bread01_cooked"
 			"targetname" "template_bread"
-			"origin" "1220 706 -190"
+			"origin" "1220 706 -250"
 			
 			"spawnflags" "0"
 			"combinability" "1"
@@ -42,17 +43,241 @@
 			"EntityTemplate" "pt_bread"
 			"spawnflags" "0"
 			"origin" "1220 706 -250"
+			"angles" "0 0 0"
 			
 			"combinability" "1"
-			"PostSpawnDirectionVariance" "0.15"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0" //0.15
 		}
+
+		// ==================== POTION: LIFE ====================
+		"add:entity"
+		{
+			"classname" "item_potion_life"
+			"targetname" "template_potion_life"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_potion_life"
+			"Template01" "template_potion_life"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_potion_life"
+			"EntityTemplate" "pt_potion_life"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== POTION: FULL LIFE ====================
+		"add:entity"
+		{
+			"classname" "item_potion_full_life"
+			"targetname" "template_potion_full_life"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_potion_full_life"
+			"Template01" "template_potion_full_life"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_potion_full_life"
+			"EntityTemplate" "pt_potion_full_life"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== POTION: MANA ====================
+		"add:entity"
+		{
+			"classname" "item_potion_mana"
+			"targetname" "template_potion_mana"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_potion_mana"
+			"Template01" "template_potion_mana"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_potion_mana"
+			"EntityTemplate" "pt_potion_mana"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== POTION: CURE POISON ====================
+		"add:entity"
+		{
+			"classname" "item_potion_cure_poison"
+			"targetname" "template_potion_cure_poison"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_potion_cure_poison"
+			"Template01" "template_potion_cure_poison"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_potion_cure_poison"
+			"EntityTemplate" "pt_potion_cure_poison"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== POTION: STONESKIN ====================
+		"add:entity"
+		{
+			"classname" "item_potion_stone"
+			"targetname" "template_potion_stone"
+			"origin" "1220 706 -250"
+			"spawnflags" "0"
+			"combinability" "1"
+		}
+		"add:entity"
+		{
+			"classname" "point_template"
+			"targetname" "pt_potion_stone"
+			"Template01" "template_potion_stone"
+			"spawnflags" "2"
+			"origin" "1220 706 -250"
+		}
+		"add:entity"
+		{
+			"classname" "env_entity_maker"
+			"targetname" "maker_potion_stone"
+			"EntityTemplate" "pt_potion_stone"
+			"spawnflags" "0"
+			"origin" "1220 706 -250"
+			"angles" "0 0 0"
+			
+			"combinability" "1"
+			"PostSpawnSpeed" "180"
+			"PostSpawnDirection" "-20 -45 0"
+			"PostSpawnDirectionVariance" "0"
+		}
+
+		// ==================== LOGIC AUTO ====================
 		"add:entity"
 		{
 			"classname" "logic_auto"
 			"spawnflags" "1"
 			"origin" "1220 706 -250"
+			
 			"OnMapSpawn" "maker_bread,SetParent,!player,0.1,-1,1,attach maker to player"
-			"OnMapSpawn" "maker_bread,SetParentAttachment,righthand,0.2,-1,1,snap maker to player"
+			"OnMapSpawn" "maker_bread,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_potion_life,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_potion_life,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_potion_full_life,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_potion_full_life,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_potion_mana,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_potion_mana,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_potion_cure_poison,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_potion_cure_poison,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+			
+			"OnMapSpawn" "maker_potion_stone,SetParent,!player,0.1,-1,1,attach maker to player"
+			"OnMapSpawn" "maker_potion_stone,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
+		}
+
+		// ==================== LOOT TABLE ====================
+		"add:entity"
+		{
+			"classname" "logic_case"
+			"targetname" "rng_loot_table_goblin" //max is 16
+			"origin" "1220 706 -250"
+			
+			//for((i=1;i<=16;i++));do echo "\"Case0$i\" \"$i\" // $(bc <<< "scale=2;100/16*$i")%";done
+			"Case01" "1" // 6.25%
+			"Case02" "2" // 12.50%
+			"Case03" "3" // 18.75%
+			"Case04" "4" // 25.00%
+			"Case05" "5" // 31.25%
+			"Case06" "6" // 37.50%
+			"Case07" "7" // 43.75%
+			"Case08" "8" // 50.00%
+			"Case09" "9" // 56.25%
+			"Case10" "10" // 62.50%
+			"Case11" "11" // 68.75%
+			"Case12" "12" // 75.00%
+			"Case13" "13" // 81.25%
+			"Case14" "14" // 87.50%
+			"Case15" "15" // 93.75%
+			"Case16" "16" // 100.00%
+			
+			"OnCase01" "maker_bread,ForceSpawn,,0,-1,1,loot roll 1"
+			"OnCase02" "maker_bread,ForceSpawn,,0,-1,1,loot roll 2"
+			"OnCase03" "maker_bread,ForceSpawn,,0,-1,1,loot roll 3"
+			"OnCase04" "maker_bread,ForceSpawn,,0,-1,1,loot roll 4"
+			"OnCase05" "maker_bread,ForceSpawn,,0,-1,1,loot roll 5"
+			"OnCase06" "maker_bread,ForceSpawn,,0,-1,1,loot roll 6"
+			"OnCase07" "maker_bread,ForceSpawn,,0,-1,1,loot roll 7"
+			"OnCase08" "maker_bread,ForceSpawn,,0,-1,1,loot roll 8"
+			"OnCase09" "maker_bread,ForceSpawn,,0,-1,1,loot roll 9"
+			"OnCase10" "maker_bread,ForceSpawn,,0,-1,1,loot roll 10"
+			"OnCase11" "maker_bread,ForceSpawn,,0,-1,1,loot roll 11"
+			"OnCase12" "maker_bread,ForceSpawn,,0,-1,1,loot roll 12"
+			"OnCase13" "maker_bread,ForceSpawn,,0,-1,1,loot roll 13"
+			"OnCase14" "maker_bread,ForceSpawn,,0,-1,1,loot roll 14"
+			"OnCase15" "maker_bread,ForceSpawn,,0,-1,1,loot roll 15"
+			"OnCase16" "maker_bread,ForceSpawn,,0,-1,1,loot roll 16"
 		}
 
 		"modify:entity"
@@ -63,11 +288,12 @@
 			}
 			"add:key"
 			{
-				"OnDeath" "maker_bread,ForceSpawn,,0,1,1,spawn reward at player"
+				"OnDeath" "rng_loot_table_goblin,PickRandom,,0,1,1,roll goblin loot table"
 			}
 		}
 	}
 }
+
 
 //useful tip commands: (AI ignore these below)
 // ent_remove_all item_food_bread01_cooked 
