@@ -1,3 +1,11 @@
+// it seems impossible to place the item on a foe when it dies, so for now it will drop near the player somewhere (as I cant find a way to make it drop in front of the player properly).
+
+// clear;egrep "classname.*npc_" * -iRIah |sed -r -e 's@^\s*(.*)@\t\t\t\t\1@g' |tr -d '\r' |sort -u |egrep "npc_servant_specter|npc_orc_sword|npc_orc_chief|npc_orc_bow|npc_necromancer_lord|npc_necromancer|npc_necro_guard_bow|npc_necro_guard|npc_lich_king|npc_lich|npc_goblin|npc_death_knight" |while read str;do echo -e "$str1\t\t\t\t$str\n$str2";done
+// ent_remove_all item_food_bread01_cooked 
+// ent_remove_all_npcs; gof; 
+// bind 8 "echo A;ent_fire relay_spawn_bread Trigger
+// bind 9 "echo B;developer 2;npc_kill"
+
 "mapadd_keyvalues"
 {
 	"PreInitialize"
@@ -48,7 +56,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0" //0.15
+			"PostSpawnDirectionVariance" ".85" //0.15
 		}
 
 		// ==================== POTION: LIFE ====================
@@ -80,7 +88,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== POTION: FULL LIFE ====================
@@ -112,7 +120,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== POTION: MANA ====================
@@ -144,7 +152,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== POTION: CURE POISON ====================
@@ -176,7 +184,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== POTION: STONESKIN ====================
@@ -208,7 +216,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== SCROLL: TELEKINESIS ====================
@@ -240,7 +248,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== SCROLL: FIRE TRAP ====================
@@ -272,7 +280,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== SCROLL: FREEZE ====================
@@ -304,7 +312,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== SCROLL: CHARM ====================
@@ -336,7 +344,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== SCROLL: FIREBALL ====================
@@ -368,7 +376,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== SCROLL: LIGHTNING BOLT ====================
@@ -400,7 +408,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== SCROLL: WEAKENING ====================
@@ -432,7 +440,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== SCROLL: FLAME ARROW ====================
@@ -464,7 +472,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== SCROLL: HEAL ====================
@@ -496,7 +504,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== SCROLL: DARK VISION ====================
@@ -528,7 +536,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== SCROLL: SANCTUARY ====================
@@ -560,7 +568,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== SCROLL: INFERNO ====================
@@ -592,7 +600,7 @@
 			"combinability" "1"
 			"PostSpawnSpeed" "180"
 			"PostSpawnDirection" "-20 -45 0"
-			"PostSpawnDirectionVariance" "0"
+			"PostSpawnDirectionVariance" ".85"
 		}
 
 		// ==================== LOGIC AUTO ====================
@@ -657,7 +665,7 @@
 			"OnMapSpawn" "maker_scroll_inferno,SetParentAttachment,righthand,0.2,-1,1,snap maker to right hand"
 		}
 
-		// ==================== LOOT TABLE ====================
+		// ==================== LOOT TABLE: GOBLIN ====================
 		"add:entity"
 		{
 			"classname" "logic_case"
@@ -665,6 +673,58 @@
 			"origin" "1220 706 -250"
 			
 			//for((i=1;i<=16;i++));do echo "\"Case0$i\" \"$i\" // $(bc <<< "scale=2;100/16*$i")%";done
+			"Case01" "1" // 6.25%
+			"Case02" "2" // 12.50%
+			"Case03" "3" // 18.75%
+			"Case04" "4" // 25.00%
+			"Case05" "5" // 31.25%
+			
+			"OnCase01" "maker_bread,ForceSpawn,,0,-1,1,loot roll 1"
+			"OnCase02" "maker_bread,ForceSpawn,,0,-1,1,loot roll 2"
+			"OnCase03" "maker_bread,ForceSpawn,,0,-1,1,loot roll 3"
+			"OnCase04" "maker_bread,ForceSpawn,,0,-1,1,loot roll 4"
+			"OnCase05" "maker_bread,ForceSpawn,,0,-1,1,loot roll 5"
+		}
+
+		// ==================== LOOT TABLE: GENERIC ====================
+		"add:entity"
+		{
+			"classname" "logic_case"
+			"targetname" "rng_loot_table_guards" //max is 16
+			"origin" "1220 706 -250"
+			
+			"Case01" "1" // 6.25%
+			"Case02" "2" // 12.50%
+			"Case03" "3" // 18.75%
+			"Case04" "4" // 25.00%
+			"Case05" "5" // 31.25%
+			"Case06" "6" // 37.50%
+			"Case07" "7" // 43.75%
+			"Case08" "8" // 50.00%
+			"Case09" "9" // 56.25%
+			"Case10" "10" // 62.50%
+			"Case11" "11" // 68.75%
+			
+			"OnCase01" "maker_bread,ForceSpawn,,0,-1,1,loot roll 1"
+			"OnCase02" "maker_bread,ForceSpawn,,0,-1,1,loot roll 2"
+			"OnCase03" "maker_bread,ForceSpawn,,0,-1,1,loot roll 3"
+			"OnCase04" "maker_bread,ForceSpawn,,0,-1,1,loot roll 4"
+			"OnCase05" "maker_bread,ForceSpawn,,0,-1,1,loot roll 5"
+			"OnCase06" "maker_potion_life,ForceSpawn,,0,-1,1,loot roll 1"
+			"OnCase07" "maker_potion_life,ForceSpawn,,0,-1,1,loot roll 1"
+			"OnCase08" "maker_potion_life,ForceSpawn,,0,-1,1,loot roll 1"
+			"OnCase09" "maker_potion_cure_poison,ForceSpawn,,0,-1,1,loot roll 4"
+			"OnCase10" "maker_potion_cure_poison,ForceSpawn,,0,-1,1,loot roll 4"
+			"OnCase11" "maker_potion_cure_poison,ForceSpawn,,0,-1,1,loot roll 4"
+		}
+
+		// ==================== LOOT TABLE: GENERIC ====================
+		"add:entity"
+		{
+			"classname" "logic_case"
+			"targetname" "rng_loot_table_generic" //max is 16
+			"origin" "1220 706 -250"
+			
 			"Case01" "1" // 6.25%
 			"Case02" "2" // 12.50%
 			"Case03" "3" // 18.75%
@@ -682,22 +742,35 @@
 			"Case15" "15" // 93.75%
 			"Case16" "16" // 100.00%
 			
-			"OnCase01" "maker_bread,ForceSpawn,,0,-1,1,loot roll 1"
-			"OnCase02" "maker_bread,ForceSpawn,,0,-1,1,loot roll 2"
-			"OnCase03" "maker_bread,ForceSpawn,,0,-1,1,loot roll 3"
-			"OnCase04" "maker_bread,ForceSpawn,,0,-1,1,loot roll 4"
-			"OnCase05" "maker_bread,ForceSpawn,,0,-1,1,loot roll 5"
-			"OnCase06" "maker_bread,ForceSpawn,,0,-1,1,loot roll 6"
-			"OnCase07" "maker_bread,ForceSpawn,,0,-1,1,loot roll 7"
-			"OnCase08" "maker_bread,ForceSpawn,,0,-1,1,loot roll 8"
-			"OnCase09" "maker_bread,ForceSpawn,,0,-1,1,loot roll 9"
-			"OnCase10" "maker_bread,ForceSpawn,,0,-1,1,loot roll 10"
-			"OnCase11" "maker_bread,ForceSpawn,,0,-1,1,loot roll 11"
-			"OnCase12" "maker_bread,ForceSpawn,,0,-1,1,loot roll 12"
+			"OnCase01" "maker_potion_life,ForceSpawn,,0,-1,1,loot roll 1"
+			"OnCase02" "maker_potion_full_life,ForceSpawn,,0,-1,1,loot roll 2"
+			"OnCase03" "maker_potion_mana,ForceSpawn,,0,-1,1,loot roll 3"
+			"OnCase04" "maker_potion_cure_poison,ForceSpawn,,0,-1,1,loot roll 4"
+			"OnCase05" "maker_potion_stone,ForceSpawn,,0,-1,1,loot roll 5"
+			"OnCase06" "maker_scroll_telekynesis,ForceSpawn,,0,-1,1,loot roll 6"
+			"OnCase07" "maker_scroll_firetrap,ForceSpawn,,0,-1,1,loot roll 7"
+			"OnCase08" "maker_scroll_freeze,ForceSpawn,,0,-1,1,loot roll 8"
+			"OnCase09" "maker_scroll_charm,ForceSpawn,,0,-1,1,loot roll 9"
+			"OnCase10" "maker_scroll_fireball,ForceSpawn,,0,-1,1,loot roll 10"
+			"OnCase11" "maker_scroll_lightning,ForceSpawn,,0,-1,1,loot roll 11"
+			"OnCase12" "maker_scroll_shrink,ForceSpawn,,0,-1,1,loot roll 12"
 			"OnCase13" "maker_bread,ForceSpawn,,0,-1,1,loot roll 13"
-			"OnCase14" "maker_bread,ForceSpawn,,0,-1,1,loot roll 14"
-			"OnCase15" "maker_bread,ForceSpawn,,0,-1,1,loot roll 15"
-			"OnCase16" "maker_bread,ForceSpawn,,0,-1,1,loot roll 16"
+			//this is bugged, cant pickup: "OnCase13" "maker_scroll_flame_arrow,ForceSpawn,,0,-1,1,loot roll 13"
+			"OnCase14" "maker_scroll_heal,ForceSpawn,,0,-1,1,loot roll 14"
+			"OnCase15" "maker_scroll_magic_reflection,ForceSpawn,,0,-1,1,loot roll 15"
+			"OnCase16" "maker_scroll_inferno,ForceSpawn,,0,-1,1,loot roll 16"
+		}
+
+		"modify:entity"
+		{
+			"TargetMarkers"
+			{
+				"classname" "npc_death_knight"
+			}
+			"add:key"
+			{
+				"OnDeath" "rng_loot_table_guards,PickRandom,,0,1,1,roll loot table"
+			}
 		}
 
 		"modify:entity"
@@ -708,15 +781,130 @@
 			}
 			"add:key"
 			{
-				"OnDeath" "rng_loot_table_goblin,PickRandom,,0,1,1,roll goblin loot table"
+				"OnDeath" "rng_loot_table_goblin,PickRandom,,0,1,1,roll loot table"
 			}
 		}
+
+		"modify:entity"
+		{
+			"TargetMarkers"
+			{
+				"classname" "npc_lich"
+			}
+			"add:key"
+			{
+				"OnDeath" "rng_loot_table_generic,PickRandom,,0,1,1,roll loot table"
+			}
+		}
+
+		"modify:entity"
+		{
+			"TargetMarkers"
+			{
+				"classname" "npc_lich_king"
+			}
+			"add:key"
+			{
+				"OnDeath" "rng_loot_table_generic,PickRandom,,0,1,1,roll loot table"
+			}
+		}
+
+		"modify:entity"
+		{
+			"TargetMarkers"
+			{
+				"classname" "npc_necro_guard"
+			}
+			"add:key"
+			{
+				"OnDeath" "rng_loot_table_guards,PickRandom,,0,1,1,roll loot table"
+			}
+		}
+
+		"modify:entity"
+		{
+			"TargetMarkers"
+			{
+				"classname" "npc_necro_guard_bow"
+			}
+			"add:key"
+			{
+				"OnDeath" "rng_loot_table_guards,PickRandom,,0,1,1,roll loot table"
+			}
+		}
+
+		"modify:entity"
+		{
+			"TargetMarkers"
+			{
+				"classname" "npc_necromancer"
+			}
+			"add:key"
+			{
+				"OnDeath" "rng_loot_table_generic,PickRandom,,0,1,1,roll loot table"
+			}
+		}
+
+		"modify:entity"
+		{
+			"TargetMarkers"
+			{
+				"classname" "npc_necromancer_lord"
+			}
+			"add:key"
+			{
+				"OnDeath" "rng_loot_table_generic,PickRandom,,0,1,1,roll loot table"
+			}
+		}
+
+		"modify:entity"
+		{
+			"TargetMarkers"
+			{
+				"classname" "npc_orc_bow"
+			}
+			"add:key"
+			{
+				"OnDeath" "rng_loot_table_guards,PickRandom,,0,1,1,roll loot table"
+			}
+		}
+
+		"modify:entity"
+		{
+			"TargetMarkers"
+			{
+				"classname" "npc_orc_chief"
+			}
+			"add:key"
+			{
+				"OnDeath" "rng_loot_table_generic,PickRandom,,0,1,1,roll loot table"
+			}
+		}
+
+		"modify:entity"
+		{
+			"TargetMarkers"
+			{
+				"classname" "npc_orc_sword"
+			}
+			"add:key"
+			{
+				"OnDeath" "rng_loot_table_guards,PickRandom,,0,1,1,roll loot table"
+			}
+		}
+
+		"modify:entity"
+		{
+			"TargetMarkers"
+			{
+				"classname" "npc_servant_specter"
+			}
+			"add:key"
+			{
+				"OnDeath" "rng_loot_table_generic,PickRandom,,0,1,1,roll loot table"
+			}
+		}
+		
 	}
 }
 
-
-//useful tip commands: (AI ignore these below)
-// ent_remove_all item_food_bread01_cooked 
-// ent_remove_all_npcs; gof; 
-// bind 8 "echo A;ent_fire relay_spawn_bread Trigger
-// bind 9 "echo B;developer 2;npc_kill"
